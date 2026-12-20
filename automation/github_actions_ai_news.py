@@ -80,9 +80,7 @@ def resolve_gemini_model():
     preferred = (
         "gemini-3.5-flash-lite",
         "gemini-3.5-flash",
-        "gemini-2.5-flash",
         "gemini-2.0-flash",
-        "gemini-2.5-pro",
         "gemini-1.5-flash",
         "gemini-1.5-pro",
     )
@@ -91,10 +89,10 @@ def resolve_gemini_model():
             if name == exact_name or name.startswith(exact_name + "-"):
                 return name
 
-    flash_models = [name for name in compatible if "flash" in name]
-    if flash_models:
-        return flash_models[0]
-    return compatible[0]
+    raise RuntimeError(
+        "No currently supported text Gemini model was found "
+        "(checked 3.5, 2.0, and 1.5 families)."
+    )
 
 
 GEMINI_MODEL = resolve_gemini_model()
