@@ -64,15 +64,34 @@ def resolve_gemini_model():
     for model in models.get("models", []):
         methods = model.get("supportedGenerationMethods", [])
         name = str(model.get("name", "")).removeprefix("models/").lower()
-        if "generateContent" in methods and name:
+        if "generateContent" not in methods or not name:
+            continue
+        if any(marker in name for marker in ("tts", "audio", "image", "imagen", "veo")):
+            continue
+        if "gemini" in name:
             compatible.append(name)
 
     if not compatible:
-        raise RuntimeError("No Gemini model supporting generateContent is available for this API key.")
+        raise RuntimeError(
+            "No text-generation Gemini model is available for this API key "
+            "(TTS/audio/image/video models were excluded)."
+        )
 
-    for name in compatible:
-        if "flash" in name.lower():
-            return name
+    preferred = (
+        "gemini-2.5-flash",
+        "gemini-2.0-flash",
+        "gemini-2.5-pro",
+        "gemini-1.5-flash",
+        "gemini-1.5-pro",
+    )
+    for exact_name in preferred:
+        for name in compatible:
+            if name == exact_name or name.startswith(exact_name + "-"):
+                return name
+
+    flash_models = [name for name in compatible if "flash" in name]
+    if flash_models:
+        return flash_models[0]
     return compatible[0]
 
 
