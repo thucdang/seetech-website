@@ -439,8 +439,12 @@ function seetech_core_handle_legacy_redirects() {
 	$table = $wpdb->prefix . 'seetech_redirects';
 	$row   = $wpdb->get_row( $wpdb->prepare( "SELECT id, target_path, http_code FROM {$table} WHERE source_path = %s LIMIT 1", $clean ) );
 	if ( $row ) {
+		$target_path = '/' . trim( (string) $row->target_path, '/' );
+		if ( '/' === $target_path || $target_path === $clean ) {
+			return;
+		}
 		$wpdb->query( $wpdb->prepare( "UPDATE {$table} SET hits = hits + 1 WHERE id = %d", $row->id ) );
-		wp_redirect( home_url( $row->target_path ), (int) $row->http_code ?: 301 );
+		wp_redirect( home_url( $target_path ), (int) $row->http_code ?: 301 );
 		exit;
 	}
 
