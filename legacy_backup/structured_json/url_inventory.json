@@ -1,0 +1,751 @@
+[
+  {
+    "entity_type": "homepage",
+    "old_path": "/",
+    "old_url": "https://www.seetech.com.vn/",
+    "http_status": 200,
+    "title": "seetech.com.vn"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/1512631994",
+    "old_url": "https://www.seetech.com.vn/1512631994",
+    "http_status": 200,
+    "title": ""
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/1512634411",
+    "old_url": "https://www.seetech.com.vn/1512634411",
+    "http_status": 200,
+    "title": "Chân Camera"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/1512634877",
+    "old_url": "https://www.seetech.com.vn/1512634877",
+    "http_status": 200,
+    "title": "Gizomos"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/1512634931",
+    "old_url": "https://www.seetech.com.vn/1512634931",
+    "http_status": 200,
+    "title": "Libec"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/1512635130",
+    "old_url": "https://www.seetech.com.vn/1512635130",
+    "http_status": 200,
+    "title": "Lumantek"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/azden",
+    "old_url": "https://www.seetech.com.vn/azden",
+    "http_status": 200,
+    "title": "Livestream"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/cables-conectors",
+    "old_url": "https://www.seetech.com.vn/cables-conectors",
+    "http_status": 200,
+    "title": "Cables & Conectors"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/converters",
+    "old_url": "https://www.seetech.com.vn/converters",
+    "http_status": 200,
+    "title": "Converters"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/distributor",
+    "old_url": "https://www.seetech.com.vn/distributor",
+    "http_status": 200,
+    "title": "Distributor"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/hd-encoder-stream-analyzer",
+    "old_url": "https://www.seetech.com.vn/hd-encoder-stream-analyzer",
+    "http_status": 200,
+    "title": "HD encoder/Stream Analyzer"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/hifi-audio-sotm-1587717669",
+    "old_url": "https://www.seetech.com.vn/hifi-audio-sotm-1587717669",
+    "http_status": 200,
+    "title": "HIFI AUDIO - SOTM"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/man-hinh-monitor",
+    "old_url": "https://www.seetech.com.vn/man-hinh-monitor",
+    "http_status": 200,
+    "title": "Màn hình - Monitor"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/may-quay-phim",
+    "old_url": "https://www.seetech.com.vn/may-quay-phim",
+    "http_status": 200,
+    "title": "Máy Quay Phim"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/Motorola",
+    "old_url": "https://www.seetech.com.vn/Motorola",
+    "http_status": 200,
+    "title": "Libec"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/ong-kinh-lens",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-lens",
+    "http_status": 200,
+    "title": "Ống Kính Chuyên Nghiệp"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/phan-mem",
+    "old_url": "https://www.seetech.com.vn/phan-mem",
+    "http_status": 200,
+    "title": "Phần Mềm"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/Phu-kien-cong-nghe-1512611949-5267818",
+    "old_url": "https://www.seetech.com.vn/Phu-kien-cong-nghe-1512611949-5267818",
+    "http_status": 200,
+    "title": "Thiết Bị Lưu Trữ"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/Phu-kien-cong-nghe-1512611949-8317744",
+    "old_url": "https://www.seetech.com.vn/Phu-kien-cong-nghe-1512611949-8317744",
+    "http_status": 200,
+    "title": "Thiết Bị Lưu Trữ"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/Tai-nghe-1512611949-4641684",
+    "old_url": "https://www.seetech.com.vn/Tai-nghe-1512611949-4641684",
+    "http_status": 200,
+    "title": "Thẻ Nhớ"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/Tai-nghe-1512611949-5014549",
+    "old_url": "https://www.seetech.com.vn/Tai-nghe-1512611949-5014549",
+    "http_status": 200,
+    "title": "Thẻ Nhớ"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/USB-1512611949-2225652",
+    "old_url": "https://www.seetech.com.vn/USB-1512611949-2225652",
+    "http_status": 200,
+    "title": "Ổ Cứng"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/USB-1512611949-6871406",
+    "old_url": "https://www.seetech.com.vn/USB-1512611949-6871406",
+    "http_status": 200,
+    "title": "Ổ Cứng"
+  },
+  {
+    "entity_type": "category",
+    "old_path": "/video-switcher",
+    "old_url": "https://www.seetech.com.vn/video-switcher",
+    "http_status": 200,
+    "title": "Video Switcher"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/1512912268",
+    "old_url": "https://www.seetech.com.vn/1512912268",
+    "http_status": 200,
+    "title": "Insta360 AIR Dùng Cho Thiết Bị Android"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-chia-tin-hieu-sdi-hdmi-ez-distributor",
+    "old_url": "https://www.seetech.com.vn/bo-chia-tin-hieu-sdi-hdmi-ez-distributor",
+    "http_status": 200,
+    "title": "Bộ Chia Tín Hiệu SDI-HDMI ez-Distributor"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-chuyen-tin-hieu-video-ez-pro-vs4",
+    "old_url": "https://www.seetech.com.vn/bo-chuyen-tin-hieu-video-ez-pro-vs4",
+    "http_status": 200,
+    "title": "Bộ Chuyển Video Switcher EZ-Pro VS4"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-chuyen-video-switcher-ez-pro-vs10",
+    "old_url": "https://www.seetech.com.vn/bo-chuyen-video-switcher-ez-pro-vs10",
+    "http_status": 200,
+    "title": "Bộ Chuyển Video Switcher Lumantek EZ-PRO VS10"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-chuyen-video-switcher-ez-pro-vs6",
+    "old_url": "https://www.seetech.com.vn/bo-chuyen-video-switcher-ez-pro-vs6",
+    "http_status": 200,
+    "title": "Bộ Chuyển Video Switcher EZ-PRO VS6"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-doi-tin-hieu-ez-converter",
+    "old_url": "https://www.seetech.com.vn/bo-doi-tin-hieu-ez-converter",
+    "http_status": 200,
+    "title": "Bộ Đổi Tín Hiệu ez-Converter"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-doi-tin-hieu-hd-sdi-sang-analog",
+    "old_url": "https://www.seetech.com.vn/bo-doi-tin-hieu-hd-sdi-sang-analog",
+    "http_status": 200,
+    "title": "Bộ Đổi Tín Hiệu BAT Converter"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-doi-tin-hieu-sdi-1-vao-6-ra-bat-distributor",
+    "old_url": "https://www.seetech.com.vn/bo-doi-tin-hieu-sdi-1-vao-6-ra-bat-distributor",
+    "http_status": 200,
+    "title": "Bộ Chia Tín Hiệu SDI 1 Vào 6 Ra BAT-Distributor"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-ma-hoa-hd-encodulator",
+    "old_url": "https://www.seetech.com.vn/bo-ma-hoa-hd-encodulator",
+    "http_status": 200,
+    "title": "Bộ Mã Hóa HD Encodulator"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/bo-ma-hoa-qua-mang-ip-ez-caster-en8",
+    "old_url": "https://www.seetech.com.vn/bo-ma-hoa-qua-mang-ip-ez-caster-en8",
+    "http_status": 200,
+    "title": "Bộ Mã Hóa Qua mạng IP ez-Caster EN8"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/camera-insta360-one-1698045734",
+    "old_url": "https://www.seetech.com.vn/camera-insta360-one-1698045734",
+    "http_status": 200,
+    "title": "Camera Insta360 ONE"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/camera-insta360-one",
+    "old_url": "https://www.seetech.com.vn/camera-insta360-one",
+    "http_status": 200,
+    "title": "Camera Insta360 ONE"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/camera-insta360-pro-4k",
+    "old_url": "https://www.seetech.com.vn/camera-insta360-pro-4k",
+    "http_status": 200,
+    "title": "Camera Insta360 Pro 4K"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-gizomos-gp-203ak1",
+    "old_url": "https://www.seetech.com.vn/chan-camera-gizomos-gp-203ak1",
+    "http_status": 200,
+    "title": "Chân Camera Gizomos GP-203AK1"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-gizomos-gp-234ak2-chuyen-nghiep",
+    "old_url": "https://www.seetech.com.vn/chan-camera-gizomos-gp-234ak2-chuyen-nghiep",
+    "http_status": 200,
+    "title": "Chân Camera Gizomos GP-234AK2 Chuyên Nghiệp"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-gizomos-gp-26a4",
+    "old_url": "https://www.seetech.com.vn/chan-camera-gizomos-gp-26a4",
+    "http_status": 200,
+    "title": "Chân Camera Gizomos GP-26A4"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-gizomos-gp-26a5",
+    "old_url": "https://www.seetech.com.vn/chan-camera-gizomos-gp-26a5",
+    "http_status": 200,
+    "title": "Chân Camera Gizomos GP-26A5"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-gizomos-gp-26c4",
+    "old_url": "https://www.seetech.com.vn/chan-camera-gizomos-gp-26c4",
+    "http_status": 200,
+    "title": "Chân Camera Gizomos GP-26C4"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-gizomos-gt-23a5s",
+    "old_url": "https://www.seetech.com.vn/chan-camera-gizomos-gt-23a5s",
+    "http_status": 200,
+    "title": "CHÂN CAMERA GIZOMOS GT-23A5S"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-gs-750q",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-gs-750q",
+    "http_status": 200,
+    "title": "Chân máy quay Libec GS-750Q"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-hfmp-kit-monopod",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-hfmp-kit-monopod",
+    "http_status": 200,
+    "title": "Chân Camera Libec HFMP-KIT Monopod"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-lx10q",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-lx10q",
+    "http_status": 200,
+    "title": "CHÂN CAMERA LIBEC LX-10Q"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-lx7r",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-lx7r",
+    "http_status": 200,
+    "title": "CHÂN CAMERA LIBEC LX-7R"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-th-650x",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-th-650x",
+    "http_status": 200,
+    "title": "CHÂN CAMERA LIBEC TH-650X"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-th-x2",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-th-x2",
+    "http_status": 200,
+    "title": "CHÂN CAMERA LIBEC TH-X2"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-camera-libec-thz2",
+    "old_url": "https://www.seetech.com.vn/chan-camera-libec-thz2",
+    "http_status": 200,
+    "title": "CHÂN CAMERA LIBEC TH-Z2"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-may-anh-gizomos-ga-26a4",
+    "old_url": "https://www.seetech.com.vn/chan-may-anh-gizomos-ga-26a4",
+    "http_status": 200,
+    "title": "Chân máy ảnh GIZOMOS GA-26A4"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/chan-may-anh-gizomos-ga-26c4",
+    "old_url": "https://www.seetech.com.vn/chan-may-anh-gizomos-ga-26c4",
+    "http_status": 200,
+    "title": "Chân máy ảnh GIZOMOS GA-26C4"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/dtv-analyzer",
+    "old_url": "https://www.seetech.com.vn/dtv-analyzer",
+    "http_status": 200,
+    "title": "Bộ Mã Hóa HD DTV Analyzer"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/hifi-audio-sotm",
+    "old_url": "https://www.seetech.com.vn/hifi-audio-sotm",
+    "http_status": 200,
+    "title": "Media Network Player - SMS200"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/insta360-nano-dung-cho-thiet-bi-ios",
+    "old_url": "https://www.seetech.com.vn/insta360-nano-dung-cho-thiet-bi-ios",
+    "http_status": 200,
+    "title": "Insta360 NANO Dùng Cho Thiết Bị IOS"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/lexar-professional-1000x-sdhc-sdxc-uhs-ii-cards",
+    "old_url": "https://www.seetech.com.vn/lexar-professional-1000x-sdhc-sdxc-uhs-ii-cards",
+    "http_status": 200,
+    "title": "Thẻ nhớ Lexar® 1000x SDHC™/SDXC™ UHS-II Cards"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/lexar-professional-633x-sdhc-sdxc-uhs-i-cards",
+    "old_url": "https://www.seetech.com.vn/lexar-professional-633x-sdhc-sdxc-uhs-i-cards",
+    "http_status": 200,
+    "title": "Thẻ nhớ Lexar® 633x SDHC™/SDXC™ UHS-I Cards"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/libec-gimbal-1576556363",
+    "old_url": "https://www.seetech.com.vn/libec-gimbal-1576556363",
+    "http_status": 200,
+    "title": "Libec Gimbal"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/man-hinh-4k-q18",
+    "old_url": "https://www.seetech.com.vn/man-hinh-4k-q18",
+    "http_status": 200,
+    "title": "Màn hình Lilliput Q18-8K 17.3\" 12G-SDI/HDMI"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/man-hinh-lilliput-dual-7-rackmount-monitors-with-12g-sdi-hdmi-2-0-3-ru",
+    "old_url": "https://www.seetech.com.vn/man-hinh-lilliput-dual-7-rackmount-monitors-with-12g-sdi-hdmi-2-0-3-ru",
+    "http_status": 200,
+    "title": "Màn hình Lilliput Dual 7\" Rackmount Monitors with 12G-SDI & HDMI 2.0 (3 RU)"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/man-hinh-lilliput-pvm220s-e-21-5-live-stream-recording-monitor-with-ndi-carry-case-v-mount",
+    "old_url": "https://www.seetech.com.vn/man-hinh-lilliput-pvm220s-e-21-5-live-stream-recording-monitor-with-ndi-carry-case-v-mount",
+    "http_status": 200,
+    "title": "Màn hình Lilliput PVM220S-E 21.5\" Live Stream Recording Monitor with NDI & Carry Case (V-Mount)"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/man-hinh-lilliput-q10-10-1-ultrahigh-brightness-on-camera",
+    "old_url": "https://www.seetech.com.vn/man-hinh-lilliput-q10-10-1-ultrahigh-brightness-on-camera",
+    "http_status": 200,
+    "title": "Màn hình Lilliput Q10 10.1\" Ultrahigh Brightness On-Camera"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/may-quay-phim-chuyen-dung-sony-hxr-nx80",
+    "old_url": "https://www.seetech.com.vn/may-quay-phim-chuyen-dung-sony-hxr-nx80",
+    "http_status": 200,
+    "title": "Máy quay phim chuyên dụng Sony HXR-NX80"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/may-quay-phim-chuyen-dung-sony-pxw-z90v",
+    "old_url": "https://www.seetech.com.vn/may-quay-phim-chuyen-dung-sony-pxw-z90v",
+    "http_status": 200,
+    "title": "Máy quay phim chuyên dụng Sony PXW-Z90V"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/media-network-player",
+    "old_url": "https://www.seetech.com.vn/media-network-player",
+    "http_status": 200,
+    "title": "Media Network Player - SMS200Ultra"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-hj14ex4-3b-irse",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-hj14ex4-3b-irse",
+    "http_status": 200,
+    "title": "Ống Kính Canon HJ14ex4.3B IRSE"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-hj18ex7-6b-irse",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-hj18ex7-6b-irse",
+    "http_status": 200,
+    "title": "Ống Kính Canon HJ18ex7.6B IRSE"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-hj22ex7-6b-irse",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-hj22ex7-6b-irse",
+    "http_status": 200,
+    "title": "Ống Kính Canon HJ22ex7.6B IRSE"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-kj10ex4-5b-irse",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-kj10ex4-5b-irse",
+    "http_status": 200,
+    "title": "Ống Kính Canon KJ10ex4.5B IRSE"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-kj17ex7-7b-irsd",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-kj17ex7-7b-irsd",
+    "http_status": 200,
+    "title": "Ống Kính Canon KJ17ex7.7B IRSD"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-kj20x8-2b-krsd",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-kj20x8-2b-krsd",
+    "http_status": 200,
+    "title": "Ống Kính Canon KJ20x8.2B KRSD"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/ong-kinh-canon-kj22ex7-6b-irse-2nd-generation-hdgc-telephoto-lens",
+    "old_url": "https://www.seetech.com.vn/ong-kinh-canon-kj22ex7-6b-irse-2nd-generation-hdgc-telephoto-lens",
+    "http_status": 200,
+    "title": "Ống Kính Canon KJ22ex7.6B IRSE 2nd Generation HDgc Telephoto Lens"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/phan-mem-ban-tron-hinh-va-livestream-chuyen-nghiep-vmix-ban-quyen-vinh-vien",
+    "old_url": "https://www.seetech.com.vn/phan-mem-ban-tron-hinh-va-livestream-chuyen-nghiep-vmix-ban-quyen-vinh-vien",
+    "http_status": 200,
+    "title": "Phần mềm bàn trộn hình và Livestream chuyên nghiệp vMix (Bản quyền vĩnh viễn)"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/phan-mem-wms-giai-phap-transcoder-packaging-streaming-server-chuyen-nghiep",
+    "old_url": "https://www.seetech.com.vn/phan-mem-wms-giai-phap-transcoder-packaging-streaming-server-chuyen-nghiep",
+    "http_status": 200,
+    "title": "Phần mềm WMS – Giải pháp Transcoder, Packaging & Streaming Server chuyên nghiệp"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/sandisk-extreme-pro-sdc10-uhs-i-memory-card-read-95mb-s",
+    "old_url": "https://www.seetech.com.vn/sandisk-extreme-pro-sdc10-uhs-i-memory-card-read-95mb-s",
+    "http_status": 200,
+    "title": "SANDISK EXTREME PRO® SDHC™/SDXC™ UHS-I MEMORY CARDS"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/sandisk-ssd-pluss",
+    "old_url": "https://www.seetech.com.vn/sandisk-ssd-pluss",
+    "http_status": 200,
+    "title": "SanDisk SSD Pluss 120GB-960GB"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/sandisk-ultra-microsd-uhs-i-card",
+    "old_url": "https://www.seetech.com.vn/sandisk-ultra-microsd-uhs-i-card",
+    "http_status": 200,
+    "title": "SANDISK ULTRA® microSD UHS-I CARD"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/sandisk-ultra_-3d-ssd",
+    "old_url": "https://www.seetech.com.vn/sandisk-ultra_-3d-ssd",
+    "http_status": 200,
+    "title": "SANDISK ULTRA® 3D SSD 250GB-2TB"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/sony-ssd-professional-sv-gs48-dung-luong-480gb",
+    "old_url": "https://www.seetech.com.vn/sony-ssd-professional-sv-gs48-dung-luong-480gb",
+    "http_status": 200,
+    "title": "Sony SSD professional SV-GS48 dung lượng 480GB"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/sony-ssd-professional-sv-gs96-dung-luong-960gb",
+    "old_url": "https://www.seetech.com.vn/sony-ssd-professional-sv-gs96-dung-luong-960gb",
+    "http_status": 200,
+    "title": "Sony SSD professional SV-GS96 dung lượng 960GB"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/the-nho-lexar-sdhc-sdxc-uhs-ii-cards",
+    "old_url": "https://www.seetech.com.vn/the-nho-lexar-sdhc-sdxc-uhs-ii-cards",
+    "http_status": 200,
+    "title": "Thẻ nhớ Lexar® 2000x SDHC™/SDXC™ UHS-II Cards"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/the-nho-sony-sd-professional-128gb",
+    "old_url": "https://www.seetech.com.vn/the-nho-sony-sd-professional-128gb",
+    "http_status": 200,
+    "title": "Thẻ nhớ Sony SD Professional 128GB"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/the-nho-sony-sd-professional-32gb",
+    "old_url": "https://www.seetech.com.vn/the-nho-sony-sd-professional-32gb",
+    "http_status": 200,
+    "title": "Thẻ nhớ Sony SD Professional 32GB"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/the-nho-sony-sd-professional-64gb",
+    "old_url": "https://www.seetech.com.vn/the-nho-sony-sd-professional-64gb",
+    "http_status": 200,
+    "title": "Thẻ nhớ Sony SD Professional 64GB SF-64P"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/thiet-bi-chen-fill-key-ez-cger-mini",
+    "old_url": "https://www.seetech.com.vn/thiet-bi-chen-fill-key-ez-cger-mini",
+    "http_status": 200,
+    "title": "Thiết Bị Chèn Fill/Key EZ-CGER Mini"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/thiet-bi-chuyen-doi-lumantek-ez",
+    "old_url": "https://www.seetech.com.vn/thiet-bi-chuyen-doi-lumantek-ez",
+    "http_status": 200,
+    "title": "Bộ Đổi Tín Hiệu Lumantek Scaler EZ-Converter"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/thiet-bi-chuyen-doi-san-xuat-livestream-studio-hd550",
+    "old_url": "https://www.seetech.com.vn/thiet-bi-chuyen-doi-san-xuat-livestream-studio-hd550",
+    "http_status": 200,
+    "title": "Thiết Bị Chuyển Đổi Sản Xuất Livestream Studio HD550"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/thiet-bi-quan-ly-phu-de-va-chia-tin-hieu-hd-lumantek-ez-cger",
+    "old_url": "https://www.seetech.com.vn/thiet-bi-quan-ly-phu-de-va-chia-tin-hieu-hd-lumantek-ez-cger",
+    "http_status": 200,
+    "title": "Thiết Bị Quản Lý Phụ Đề Và Switcher Tín Hiệu EZ-CGER"
+  },
+  {
+    "entity_type": "product",
+    "old_path": "/thiet-bi-tron-tin-hieu-hd-sdi-lumantek-ez-pro-vm6",
+    "old_url": "https://www.seetech.com.vn/thiet-bi-tron-tin-hieu-hd-sdi-lumantek-ez-pro-vm6",
+    "http_status": 200,
+    "title": "Bộ Trộn Tín Hiệu HD-SDI EZ-PRO VM6"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/dang-cap-tai-nghe-the-he-moi-sony-wh-1000xm4-dinh-cao-chong-on-thong-minh",
+    "old_url": "https://www.seetech.com.vn/dang-cap-tai-nghe-the-he-moi-sony-wh-1000xm4-dinh-cao-chong-on-thong-minh",
+    "http_status": 200,
+    "title": "Đẳng cấp tai nghe thế hệ mới Sony WH-1000XM4 - Đỉnh cao chống ồn thông minh"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/google-cong-bo-ba-dien-thoai-pixel-moi",
+    "old_url": "https://www.seetech.com.vn/google-cong-bo-ba-dien-thoai-pixel-moi",
+    "http_status": 200,
+    "title": "Google công bố ba điện thoại Pixel mới"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/insta360-nano-s-bien-iphone-thanh-camera-360",
+    "old_url": "https://www.seetech.com.vn/insta360-nano-s-bien-iphone-thanh-camera-360",
+    "http_status": 200,
+    "title": "Insta360 Nano S biến iPhone thành camera 360"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/insta360-one-x",
+    "old_url": "https://www.seetech.com.vn/insta360-one-x",
+    "http_status": 200,
+    "title": "Insta360 ONE X"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/kham-pha-the-gioi-voi-ong-kinh-sony-sieu-zoom-sel200600g",
+    "old_url": "https://www.seetech.com.vn/kham-pha-the-gioi-voi-ong-kinh-sony-sieu-zoom-sel200600g",
+    "http_status": 200,
+    "title": "Khám phá thế giới với ống kính Sony siêu zoom SEL200600G"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/loa-khong-day-thuy-tinh-sony-lspx-s2",
+    "old_url": "https://www.seetech.com.vn/loa-khong-day-thuy-tinh-sony-lspx-s2",
+    "http_status": 200,
+    "title": "Loa Không Dây Thủy Tinh Sony LSPX-S2"
+  },
+  {
+    "entity_type": "article",
+    "old_path": "/thu-tuong-de-nghi-nguoi-dan-ca-nuoc-cai-bluezone",
+    "old_url": "https://www.seetech.com.vn/thu-tuong-de-nghi-nguoi-dan-ca-nuoc-cai-bluezone",
+    "http_status": 200,
+    "title": "Thủ tướng đề nghị người dân cả nước cài Bluezone"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/chinh-sach-bao-hanh",
+    "old_url": "https://www.seetech.com.vn/chinh-sach-bao-hanh",
+    "http_status": 200,
+    "title": "Chính Sách Bảo Hành"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Chinh-Sach-Rieng-Tu-1512611949-4911322",
+    "old_url": "https://www.seetech.com.vn/Chinh-Sach-Rieng-Tu-1512611949-4911322",
+    "http_status": 200,
+    "title": "Chính Sách Bảo Mật"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Dich-vu-1512611949-6174574",
+    "old_url": "https://www.seetech.com.vn/Dich-vu-1512611949-6174574",
+    "http_status": 200,
+    "title": "Dịch vụ"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Dieu-Khoan-Dieu-Kien-1512611949-5664923",
+    "old_url": "https://www.seetech.com.vn/Dieu-Khoan-Dieu-Kien-1512611949-5664923",
+    "http_status": 200,
+    "title": "Điều Khoản Sử Dụng"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Giao-hang-Nhan-hang-1512611949-669301",
+    "old_url": "https://www.seetech.com.vn/Giao-hang-Nhan-hang-1512611949-669301",
+    "http_status": 200,
+    "title": "Giao hàng & Nhận hàng"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Gioi-thieu-1512611949-8441230",
+    "old_url": "https://www.seetech.com.vn/Gioi-thieu-1512611949-8441230",
+    "http_status": 200,
+    "title": "Giới thiệu"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/https-seetech-com-vn-contact",
+    "old_url": "https://www.seetech.com.vn/https-seetech-com-vn-contact",
+    "http_status": 200,
+    "title": "Liên Hệ"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Huong-dan-dat-hang-1512611949-4463844",
+    "old_url": "https://www.seetech.com.vn/Huong-dan-dat-hang-1512611949-4463844",
+    "http_status": 200,
+    "title": "Hướng dẫn đặt hàng"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Huong-dan-doi-tra-hang-1512611949-6755646",
+    "old_url": "https://www.seetech.com.vn/Huong-dan-doi-tra-hang-1512611949-6755646",
+    "http_status": 200,
+    "title": "Chính Sách Đổi Trả Hàng"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Tam-nhin-su-menh-1512611949-5979467",
+    "old_url": "https://www.seetech.com.vn/Tam-nhin-su-menh-1512611949-5979467",
+    "http_status": 200,
+    "title": "Tầm nhìn - sứ mệnh"
+  },
+  {
+    "entity_type": "static_page",
+    "old_path": "/Tuyen-dung-1512611949-2515918",
+    "old_url": "https://www.seetech.com.vn/Tuyen-dung-1512611949-2515918",
+    "http_status": 200,
+    "title": "Tuyển dụng"
+  }
+]

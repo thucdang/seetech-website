@@ -1,0 +1,63 @@
+services:
+  wp_db:
+    image: mariadb:10.11
+    container_name: seetech_wp_db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: seetech_wp
+      MYSQL_USER: seetech_wp_user
+      MYSQL_PASSWORD: seetech_wp_dev_password
+      MYSQL_ROOT_PASSWORD: seetech_wp_root_password
+    volumes:
+      - wp_db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  wordpress:
+    image: wordpress:php8.2-apache
+    container_name: seetech_wp_app
+    restart: unless-stopped
+    depends_on:
+      wp_db:
+        condition: service_healthy
+    ports:
+      - "8088:80"
+    environment:
+      WORDPRESS_DB_HOST: wp_db:3306
+      WORDPRESS_DB_USER: seetech_wp_user
+      WORDPRESS_DB_PASSWORD: seetech_wp_dev_password
+      WORDPRESS_DB_NAME: seetech_wp
+    volumes:
+      - wp_html_data:/var/www/html
+      - ./wordpress/php-uploads.ini:/usr/local/etc/php/conf.d/uploads.ini:ro
+      - ./wordpress/wp-content/themes/seetech:/var/www/html/wp-content/themes/seetech
+      - ./wordpress/wp-content/plugins/seetech-core:/var/www/html/wp-content/plugins/seetech-core
+      - ./legacy_backup:/legacy_backup:ro
+
+  wpcli:
+    image: wordpress:cli-php8.2
+    container_name: seetech_wp_cli
+    depends_on:
+      wp_db:
+        condition: service_healthy
+      wordpress:
+        condition: service_started
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: wp_db:3306
+      WORDPRESS_DB_USER: seetech_wp_user
+      WORDPRESS_DB_PASSWORD: seetech_wp_dev_password
+      WORDPRESS_DB_NAME: seetech_wp
+    volumes:
+      - wp_html_data:/var/www/html
+      - ./wordpress/wp-content/themes/seetech:/var/www/html/wp-content/themes/seetech
+      - ./wordpress/wp-content/plugins/seetech-core:/var/www/html/wp-content/plugins/seetech-core
+      - ./legacy_backup:/legacy_backup:ro
+    entrypoint: ["tail", "-f", "/dev/null"]
+
+volumes:
+  wp_db_data:
+  wp_html_data:

@@ -1,0 +1,3418 @@
+[
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/files/KJ17ex7_7B_Series-p8679-c3994-en_EU-1348737753.pdf",
+    "is_internal": true,
+    "local_path": "",
+    "status": "FAILED",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/01.bmp",
+    "is_internal": true,
+    "local_path": "",
+    "status": "FAILED",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/02.bmp",
+    "is_internal": true,
+    "local_path": "",
+    "status": "FAILED",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/15140073844214_SDSDXXG-032G-GN4IN.jpg?t=1514007384",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/15140073844214_SDSDXXG-032G-GN4IN.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 58075,
+    "sha256": "b834c313642cc7e61476cb2ac92ab3ff43310121e19c999dd2a88aef1aaed6d6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/AIR01.png?t=1753148741",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/AIR01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 45258,
+    "sha256": "a629d0f4d6d5086607976f0b1f1d8640e6aa52f6ed63f85d62a9570e5c26ff84"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/BATCoSA.png?t=1753148744",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/BATCoSA.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 62115,
+    "sha256": "d5a0ad8f7db9e6d3a209929dc1da83b81c6e298c9d12325524d8358e01b9e5c1"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/BATConv.png?t=1753148742",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/BATConv.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 57025,
+    "sha256": "ece567ddf6789a7adeae3eea706cf8bd90459cbda8736cdcb7fb8b760660fd23"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/BNSlideInsta4K.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/BNSlideInsta4K.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 122670,
+    "sha256": "cccedb194e4e095b666b44df01ad82a73974d833bcd397fcd6ce9084f6296fd3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNHome378x171HD550.jpg?t=1586943559",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNHome378x171HD550.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 21202,
+    "sha256": "6a0a1e12358c65f6a98aa8c71e566b1b8d65f1c18fe1511a65c6e6ce9cc33e7c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNHome378x171TH-G3.jpg?t=1586943559",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNHome378x171TH-G3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 49759,
+    "sha256": "5821c08af9845073e8cf9fadda0ec003e818af266fc8ea8e8c239e1a12862d62"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNKhac188x171.jpg?t=1586945008",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNKhac188x171.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 23596,
+    "sha256": "1a9fbcd733944d42ef89e08e4998ffb990ab7ef0f325785517073b4e91537e76"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNPhai188x343.jpg?t=1586947707",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNPhai188x343.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 36932,
+    "sha256": "eacf8fa278c1449474b62afd204c14ad79ea7409367e49b2b7c37312a889aac8"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNSlide001.jpg?t=1586933910",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNSlide001.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 107928,
+    "sha256": "58a34d90e567f1c546390101d0410c7b9ea3b6c4b95a720a7beb8e4cc2f34659"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNSlide002%20Luma.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNSlide002 Luma.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 120917,
+    "sha256": "e54390a16d129522c946699e63d4346d962542781969b6318de5ca5c12481683"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Banner/BNSlide2020001.jpg?t=1586947708",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Banner/BNSlide2020001.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 106424,
+    "sha256": "8fb2d78b2e04987b58452223d25abf2a44ec9b704ac4d8a6ab7ef7b3145e606b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/CastN801.png?t=1753148745",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/CastN801.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 14154,
+    "sha256": "68e4232d197104293f22e69fe3f54665d87ff013ac361f1c8786c1251442c3e3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/CastN802.png?t=1753148744",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/CastN802.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 29456,
+    "sha256": "45c94587b2a1d936c705ebfd497c155c4ec060257eac7ad51227d7b5065363d0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/DTV02.png?t=1753148746",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/DTV02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 28754,
+    "sha256": "ea8da4e0cc114deea564d14b2b19aa4c4d3c8655756cdaa9be4770c5ef570b2b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-AHS.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-AHS.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 31731,
+    "sha256": "c4186b18d084d96f3cce39d93d9a844d0624b04ade602bd7285c7feab62246d0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-AS.jpg?t=1537447024",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-AS.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 22473,
+    "sha256": "5a9bfc449107feba06bcd5ad86da7e2b908cf826c9e258c18de9c9e95785c1f7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-CGER00.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-CGER00.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 33249,
+    "sha256": "49befd511a768a2a0df8058f1b674ed1ba599e25e49ec29702a90a34097a2710"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-CGER01.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-CGER01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 14831,
+    "sha256": "44dbccc41f6228846ae0ae47fa527e9c127129c3376c2d97984a63367aaa3e6a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-CGER03.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-CGER03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11350,
+    "sha256": "f4b9415b7d56344d8d665b0077f039acdd602d127103c4a361ab6989fe5c2747"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-PRO%20VM6.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-PRO VM6.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11971,
+    "sha256": "0a408c258d567dc08c4365a4157a897d32455a802ca9ccb5bbee8b4323abda4e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-PROVM6.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-PROVM6.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 33053,
+    "sha256": "a8052a27a3badf08e80966d0cd3b10cafac90315abc16760248b7fce20010c58"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-Pro%20VS4%2001.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-Pro VS4 01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 34273,
+    "sha256": "d2fbeaa3cf8bdedb37586db154f4409ebafd057c3c093d22cbe5550293a5ee5a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-Pro%20VS4%2002.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-Pro VS4 02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 55145,
+    "sha256": "f3d91e6d7aef8aaa5f32e461a59791393a572c149c25de354cab8e2a1fe30b06"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/EZ-Pro%20VS4.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/EZ-Pro VS4.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 58597,
+    "sha256": "e76ab77d9f2a49a065beaff57df1414a834c002eaf6cfa7da5db88f79f2a4894"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Fa120x120.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Fa120x120.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 1031,
+    "sha256": "1116a494851c376cd94687369d18935097ed90fd185908dd4f4d1adab3f8f2e1"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26A401.jpg?t=1523183822",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26A401.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17910,
+    "sha256": "7f0db91c5ccb0341f406c0e7957fccba5ee44e0d6a1308b2ae49c5ea5f8f35ce"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26A402.jpg?t=1523183822",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26A402.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 23728,
+    "sha256": "1ddc896f61b61d9b389f2fc3e649e0a2e437619ebc64fb276717cc56d343aacf"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26A403.jpg?t=1523185141",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26A403.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 30438,
+    "sha256": "64ac3b4dcc954fd57ff6bf80583c9aa422fa32dba01f31ab84d24f473f3e3620"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26A404.jpg?t=1523185141",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26A404.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 30095,
+    "sha256": "f71aabab326ea7795b14b8bc869f60d682d0dd44df652a8f2f876c033f5a390c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26A405.jpg?t=1523185141",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26A405.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17669,
+    "sha256": "51e74eb39a79f41f322b858aff56070c5eefbf2cb37efaead2cbfb8702723120"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P01.jpg?t=1522476179",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 57200,
+    "sha256": "742e0ef4a637f8dc89edc2eb0b36ac08de8dc1b4f6fcad6ae792a44693e0ffab"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P02.jpg?t=1522476180",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 69261,
+    "sha256": "f14397810eaf89a2d56b1e91660f6c6e7ab5e6ece912210282c7b062ce29828c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P03.jpg?t=1753148740",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 106909,
+    "sha256": "7ad385a3443c6b9edff1de02e57d7445ecda6f5c5fce8ac685fc1c5dce52a348"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P04.jpg?t=1753148739",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P04.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 87507,
+    "sha256": "00943c529f764442bc0e304db2a1d5fe704ee76841d604d1b74bcabc0912af42"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P05.jpg?t=1522476181",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P05.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 83138,
+    "sha256": "b2fcbc352f637f59160692ebac5ae5bd193d588a730c65c108ed235ba0aed63c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P06.jpg?t=1753148738",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P06.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 66415,
+    "sha256": "386be22cbc3dd5db1ed72d5fbb8b87ac969ca1556c6e5a07d7de4a1ada67a3f7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA-26C4P07.jpg?t=1753148739",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA-26C4P07.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43926,
+    "sha256": "2268d083035248c9d4e14ad92493f844fbf4fc5181a61c698092e38ec71ace6a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GA26C401.jpg?t=1522333203",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GA26C401.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20006,
+    "sha256": "d7984a41e0706787de73b6fa6f61d1e802e205da2313be5daa55511253655f45"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-203AK1.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-203AK1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11158,
+    "sha256": "473775d809a19170e7fc9eea1eecea420fcaad7ccb9edd7d3192b666b66b98a9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-203AKSP01.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-203AKSP01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 22402,
+    "sha256": "5c769d89d1816d61e708cad845fef4386daacd79155577ca74caaac4eeadd8f1"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-203AKSP02.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-203AKSP02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 8878,
+    "sha256": "0e933e795a15bf5e8547c173ddfba2e68badacb022010f547e568538fc4a1d92"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-203AKSP03.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-203AKSP03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 25127,
+    "sha256": "ea81ec228a0e99a6adf713304696c395cf473b5021b9a4148fe59dadf2c5b66e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-234AK2.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-234AK2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12371,
+    "sha256": "d9106918ca4e7ece66adf669b2815dd013928935c3755ec6cfbce11689092c5a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-234AK21.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-234AK21.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 14181,
+    "sha256": "a099a99dc0fe2ba51fcf5aeafdd010a5b68123585eded1107f200c5aefa4fd3f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-234AK22.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-234AK22.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17168,
+    "sha256": "c309ffb227c84d7eb59338fc44e30bd0ceabcd0c3339bf6ea23f572581581b89"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-234AK23.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-234AK23.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 8634,
+    "sha256": "09a04e7dacce09e7a100b2074f796e9b11977cfeb179a9b8fc8d5e6d49219620"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26A5.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26A5.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 10079,
+    "sha256": "7c9f3b51b066a453dd86632b63f9663080593ba4628eb7c16bd1b2e0adb29ab3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26A501.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26A501.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18591,
+    "sha256": "8a6164c48748d97b03a7a2307464df39de41a971695aa0d8e972e48708afb56f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26A502.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26A502.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20051,
+    "sha256": "b61a8825ac8701d37a96eb751066e2be05af3d18d1e624cf9932c8faa7fa5a0a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26A503.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26A503.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 10463,
+    "sha256": "f1c7f726281372fb87a652d3d52abb2002609782bfdbbaad924022a9cc16f601"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26A504.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26A504.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11550,
+    "sha256": "b89a8ac6c342cc578a7ed2f179fc61be19b5c0d35b685c0003e780e7aa15cd2c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26C401.jpg?t=1523090728",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26C401.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 45929,
+    "sha256": "7af78b3585ba024067c43299184c86e017df4a27c27aa8cee513552263fa2ce3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26C402.jpg?t=1523090728",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26C402.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 62262,
+    "sha256": "9422edcd6268297f0104679f7281535e3a6baaba1f9617c3ae3d0729adb9f696"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26C403.jpg?t=1523090729",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26C403.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 59515,
+    "sha256": "5eff6de54fea3449557801f776804653505b2088e752c17ab3b06b143a636602"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26C404.jpg?t=1523095007",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26C404.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 65503,
+    "sha256": "39abfcfc9d112b51ac65efec002f6fe18136c1813397cc35eb94f689c37b6d6b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP-26C405.jpg?t=1523090729",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP-26C405.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 57329,
+    "sha256": "c4cd33279d32d0f3569eac39c7b0e23cf6460b709abe8de03d67ff3fb227f2e5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP203.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP203.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 62289,
+    "sha256": "d853cf346dc01f62300000f6bce65df4d386a3d174d57fe36c38bd8d58246485"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP203A.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP203A.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 27310,
+    "sha256": "442406d364ca934c05adc7d94076e1fb5211b780953de5354550e2d047d61bc6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GP203AK.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GP203AK.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16933,
+    "sha256": "94b62b76beb5cd64b01a92a96bc297c519f14e25cbdbcdf7f72a36234f0e6401"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5S.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5S.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12657,
+    "sha256": "3aa4e5796b4024bcd74710275c5296c8c0050813df84c069d55e16864afab4cd"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5S01.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5S01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 21216,
+    "sha256": "30d14cbc595bda025b7c2469b1bc13034a47bf460e82b729f0b97ae397d037bf"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5S02.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5S02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 25265,
+    "sha256": "624ccefbd82aaa4ff034f04f2a53c6dbbb7a38ed90b9006fb8371f405993bfbc"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5SB.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5SB.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 10335,
+    "sha256": "5524d507c63dde64d64e628c97d9528a5c63b8cd902d28d19a7e0180d8cd2e3a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5SG.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5SG.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11184,
+    "sha256": "1387e9fccf8efb4629a6b13b76a0787309494fa1bb6c70492b7a6576899565f9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5SL.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5SL.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 10744,
+    "sha256": "78d473547258c27c856abb34f0b9e6fbfe5082d9ba1d942ad9632c60aa2d6c89"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5SS.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5SS.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 9763,
+    "sha256": "659f0d05b7f549981dad23b2bc4ecc41a0213ed5a2631a3549956c1d03b80355"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/GT-23A5STo.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/GT-23A5STo.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 27699,
+    "sha256": "5adb45ebb6faa655c448bac3d44795ce6bd588d8d15a6433931f49e77b2e0add"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HD%20Enco00.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HD Enco00.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20107,
+    "sha256": "7b5c4ecbbeaa96acdd4fab5d7604def30ddf6e6719e268bab0484eb353173132"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HD%20Enco01.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HD Enco01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 11074,
+    "sha256": "a57da91730551b8cc47bfe963e08f6f35a4a160c09d627448ff2246a0fe28fd3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HD%20Enco02.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HD Enco02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 16857,
+    "sha256": "ab46faf6514057321e3a1a4d34a6260a40171c2ce5378d9cc6b6963322bdd458"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT.png?t=1753148744",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 6535,
+    "sha256": "9a3d7e5ea72a923d167ddac29f3e6afbc1ff3d8ae4556ff92ea46a3042ea9445"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT_1.png?t=1753148744",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 22842,
+    "sha256": "2212140ec92f26a5e3a7dbf15bb7a705b15703ddd3e257ec6766f75138cdd53c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT_11.png?t=1753148742",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT_11.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 10499,
+    "sha256": "a586f43ddfc49c12732a4cda82a179f73e55018861bbd468eb2d1b602cb67130"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT_14.png?t=1753148742",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT_14.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 10641,
+    "sha256": "32ac7ab007abbb040d0acb0d54e05790143283eadbe67717dc40de8c5c25b7ae"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT_2_2.png?t=1753148744",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT_2_2.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 2427,
+    "sha256": "41f16f891f29b056377de5206bf4fbbf804d9c0af9965419f41a5d811da15f7e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT_5.png?t=1753148743",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT_5.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 20675,
+    "sha256": "abe4c691037b34b21cf2462362be7866fcbe62cd4f6ad665ec2d3b1ff1e9934f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HFMP_KIT_6.png?t=1753148745",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HFMP_KIT_6.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 16870,
+    "sha256": "2c6d607cdb8a7343c77a4f9de930c151c7fe696073eacafc7d7dbde5babbf1ea"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HJ14ex4_3B%20IRSE.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HJ14ex4_3B IRSE.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 35722,
+    "sha256": "796baf47e46b6ea315d9497c8a7167dfdbc03c6edc1c5e3d481c4c2fa04deb9d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HJ18ex7_6B%20IRSE01.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HJ18ex7_6B IRSE01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 37255,
+    "sha256": "59c103725c99acce5c7819a009c75946b6c0c35e9f3ec5cf70cf5f4c24f141b9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HJ18ex7_6B%20IRSE02.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HJ18ex7_6B IRSE02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 46112,
+    "sha256": "67e381dc8d0d6a444c92e6e34540bfe579d0d90d66e08bdbbbe04e13aaf1c18c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HJ18ex7_6B%20IRSE03.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HJ18ex7_6B IRSE03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43287,
+    "sha256": "77a768ef197b5627a713a4747483c2686eaa64e67d762f1ac7f34e86e822ccde"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HJ18ex7_6B%20IRSE04.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HJ18ex7_6B IRSE04.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 26732,
+    "sha256": "eeaa5447ea2ed2039325392d48ddd89bd08dba38eda5626dd88e33748dcda35d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HJ18ex7_6B%20IRSE05.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HJ18ex7_6B IRSE05.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43375,
+    "sha256": "7fe9c4b9f88694316404dbc16e0f2c21f6d14d951036d664028b46535824b481"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HXR-NX80.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HXR-NX80.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 24558,
+    "sha256": "e16373bae58f11e7d74790427af95c8e20d2a0425443f68271516452adead3e0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HXR-NX8001.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HXR-NX8001.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 15764,
+    "sha256": "8bee08c34cac9cede86758f68a87e52999684de6bbab18bb42a6457b06c48fd5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HXR-NX8002.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HXR-NX8002.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 14532,
+    "sha256": "9b05c3578d728616bf11ac360c157cf5d94ab007d0e1c3bc8ba4bfb799151504"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HXR-NX8003.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HXR-NX8003.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17139,
+    "sha256": "271309469bd2913e217bdbffef721cbcd4c89f81db0acb96a932d25d9fd6e51a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/HXR-NX8004.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/HXR-NX8004.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16464,
+    "sha256": "e2a98c274014966bfdbfb2100d33a69886a7863749ab039a0639ba02e5a34b26"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360%20Air02.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360 Air02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 47947,
+    "sha256": "f52a2ccca0a5763d7e63a3810ccf443872bff6d4214a0ebaf189ebe23357fb20"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360%20Nano01.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360 Nano01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43553,
+    "sha256": "69d2002feabef347c98bc663529f1051dc3b88b60e0763a55c32552862fdc14d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360%20Nano02.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360 Nano02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18919,
+    "sha256": "f722cbf6ed4238233b74f50f51e4455cefa86df0740962e2689391a816ad6e89"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360%20Nano03.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360 Nano03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20354,
+    "sha256": "cbb30ef3427c2ea6760b49295c76e58b5bf0ce8b1ab87e7b60904d2458c643ff"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360Air.png?t=1753148744",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360Air.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 127603,
+    "sha256": "6cc2b278db1463ce7d0e6fd0a5de37e14f29022bc171cd7da9937fe56524a274"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360pro.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360pro.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 42509,
+    "sha256": "e5c84b6787f54793f53f2cf8a3fa5d026ecd83fe9bc28e61fba1501d4cc2e77e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360pro00.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360pro00.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18140,
+    "sha256": "6fc6c54d423890de04ed85509166b3b4e4f1b52768e5afca650f51b000b02ae1"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360pro01.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360pro01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 81623,
+    "sha256": "c09a3bb02f2d78f4994f669e8de9275f872020c5930871449b359da6f476abc0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Insta360pro05.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Insta360pro05.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 326548,
+    "sha256": "14f3ddf26233c69bd8ce3acd3184481abc17bdb95f2087247b86650e5cec9db9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ10ex4_5B%20IRSE.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ10ex4_5B IRSE.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 36875,
+    "sha256": "8b626bebc53e2e86d71aeca8e260ce0658568434db5ec492f924a420156a1d5b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ17ex7_7B%20IRSD.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ17ex7_7B IRSD.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 38545,
+    "sha256": "5ae05fe18afda377e89b7d5cf2a7dda90d1deec2299b7060ad0dff73e6709c77"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ20x8_2B%20KRSD01.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ20x8_2B KRSD01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43514,
+    "sha256": "3eaca20e551e96e34a79572601b8210c1b122abe6fd49a8e252a0e53cdeaea1c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ20x8_2B%20KRSD02.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ20x8_2B KRSD02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 41038,
+    "sha256": "b57905341e693ec5ca1f55411ea65be187254a2754e04655566c4e1d3447a1e6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ20x8_2B%20KRSD03.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ20x8_2B KRSD03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 51322,
+    "sha256": "375b8c5675bc149a7d5ec989a13c51b5028a333f6d50d07d299c221186e348e3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ20x8_2B%20KRSD04.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ20x8_2B KRSD04.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 42318,
+    "sha256": "537a16a5be78d0e1b2987b40d9013592357017ccae3d0cf0213783d123c81b2a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ20x8_2B%20KRSD05.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ20x8_2B KRSD05.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43198,
+    "sha256": "fb363a46693a96f7b0beed109ab5a30155fe79ceffd5e629f67374f4ec640b03"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/KJ22ex7_6B%20IRSE.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/KJ22ex7_6B IRSE.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18979,
+    "sha256": "6104d7b64babfae4fe0857d871a62ed0a98b466bfbc542f0588d3d5f07b7d7b7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Nano01.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Nano01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 22762,
+    "sha256": "46e27590106150dda7d8891ab3922521a4f5a308dd69bc6e6d602551dd248e61"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Nano02.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Nano02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 26089,
+    "sha256": "d1bd374fd109096677f53949df99021e5e80f37fcc3682b83b934cdc6fa1d2c5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/One01.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/One01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 35093,
+    "sha256": "13d98e2ec3f7ce307940ead1be3ad6971e4d692e2669ffcd8371c03c8feadd58"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/One02.png?t=1753148746",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/One02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 29401,
+    "sha256": "911cc8bba6466dbf2ae81805f8d6b127e39a2712eea0ed021a38563a41394a8d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/PXW-Z90V.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/PXW-Z90V.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 24566,
+    "sha256": "9cc696393a2509bfb348b00e7a131eb84b88471cd9c5cabfe158bfd1af804434"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/PXW-Z90V01.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/PXW-Z90V01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16195,
+    "sha256": "0412d3d4ab25ea6e1d140969316a65ec81741427eb68191c03b6a7b2f8681163"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/PXW-Z90V02.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/PXW-Z90V02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18615,
+    "sha256": "ac9aaeb6ccb367cea47103fb1798ebbbed8635adfb3971d872361e1192dc382d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/PXW-Z90V03.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/PXW-Z90V03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18824,
+    "sha256": "01d4f980fbacdd460354a558ac534393d676de2872883f7db06da2fe7cff1688"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/PXW-Z90V04.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/PXW-Z90V04.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 14644,
+    "sha256": "358ff9c612e5d621f82da78918912f53ef8edd66c2f0dfb023badd1c2a1f97b2"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD1000X-128G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD1000X-128G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 35228,
+    "sha256": "d38ec510d25478027da6128e415388d988162fd2de7680876a2a0fdd74acb555"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD1000X-256G.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD1000X-256G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 35348,
+    "sha256": "fab4379f8dbaf177d25706fe5811382bb8b3c7db965c67efda8c78b300bb238d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD1000X-32G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD1000X-32G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 34709,
+    "sha256": "93bc5c332fa4c6c1775ce8a57d15238678656a840e4908f7d2ec2d7f6b46057c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD1000X-64G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD1000X-64G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 34276,
+    "sha256": "41d89a7c2b1715bf4174bb7ec352feaa66fce297693d9bedc2f5a207c97f9886"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD2000X-128G.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD2000X-128G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 40615,
+    "sha256": "18cd0ee3dcaf04d60835239d7fa55b98a28799c3691b8bf4c7c19e152ab9bb0f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD2000X-128GC.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD2000X-128GC.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 60545,
+    "sha256": "24475249e1551bb678f38e71a24d3647c070a904cc49714009ef71895a3575d4"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD2000X-32G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD2000X-32G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 40474,
+    "sha256": "c19ef04c2a0efdc40068006593248a9217595b577742773a121373bf01d28e63"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD2000X-32GC.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD2000X-32GC.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 60541,
+    "sha256": "027321b50baef2751d9df598b6c1d51982349b5aca20d44370e10f10b446e386"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD2000X-64G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD2000X-64G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 39468,
+    "sha256": "6d2d432380e2cd48814ac10b12624c2424ac915df1dca9eb141c0d90b1122204"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD2000X-64GC.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD2000X-64GC.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 58909,
+    "sha256": "7715c2fbbb523c7e6753d0b453597af7e764e37d50aecb7b30c04cda8b5b4f47"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD633X-128G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD633X-128G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 36712,
+    "sha256": "7319bcf726115f6d8e3fab3f3233a235ece1f4752c2e9f118b881b3a5eb69bf6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD633X-1TB.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD633X-1TB.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 38202,
+    "sha256": "11ab6f286234736d6a06e216f6b0ca02f0fac657708aeb012c8844adda224cdc"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD633X-256G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD633X-256G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 38811,
+    "sha256": "547d9e7ffd6076f5d4e2d10ee876cf843d00b62bc1a9c86c6b0b3eda8a07df39"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD633X-32G.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD633X-32G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 38503,
+    "sha256": "73d72d0c46125cd4f1e650d166e91531b062b78adffd56fad53eb689752cc624"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD633X-512G.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD633X-512G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 37136,
+    "sha256": "9aa5643b848afa399dfd2ca928044244f8ee7e2ab9c5ba898a0536609f38f9a3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Lexar/SD633X-64G.png?t=1753148751",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Lexar/SD633X-64G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 37339,
+    "sha256": "7d3814f15157798435e15605ced15ca755e757f4fc24d3fdd5fe58b996fb813a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_1.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 11587,
+    "sha256": "c7fc42bcfd029567352ab259efcfa6abb629070d59b198ee8b7b501f19f7128c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_10.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_10.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 12669,
+    "sha256": "0e913747201b846c90b4803de078f5a2ffb9f223e188bbf03a1f349c6e6bc479"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_11.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_11.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 19549,
+    "sha256": "a85e53cc87ab2b22fee2a8322a4e708fb32f3147245f7257cf9aa2ba03e8f518"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_12.png?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_12.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 24459,
+    "sha256": "38b049b6778ba40e4d8247a5c6c21ab110a79a7d84c1ada8b5a5a9e0930f29e3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_13.png?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_13.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 20553,
+    "sha256": "7a44de09b0c96a2672d3c247c8ca5595c407fe15d1aab48614ee2c619bcb6f16"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_2.png?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_2.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 10112,
+    "sha256": "e4b090453063500d1b742bcf9c85f05547ecb7c00f97513e62a2b03ee3785c3a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_3.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_3.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 12641,
+    "sha256": "53d80c64ce52a04fa6839f36eecbb7f3d13d62e32734cc9b591a194d6937fd1f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_4.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_4.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 13559,
+    "sha256": "382ee3bc30f8305cd8767eb2a19c25d1cf0ecd8cd9f6335d1a2de4bdee95e222"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_5.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_5.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 14742,
+    "sha256": "021eb163ae8da7718b1e4dfcea551736edd0366f1ba70042da676238cc83cf22"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_6.png?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_6.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 22149,
+    "sha256": "641586507a26735234e951d462a8129c1df8642ebc7e504f8b17cf018ef2094f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_7.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_7.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 26406,
+    "sha256": "52ba81767bded1792ae1c8f0ae7fb8391dec276631ed83843bec81dfe65c4cdb"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_8.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_8.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 20110,
+    "sha256": "603bdb47bb9159d047ba1d519783351e7f4114a037a73fced158be8b300f5d08"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec-G3/TH-G3_9.png?t=1753148750",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec-G3/TH-G3_9.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 18572,
+    "sha256": "677240ee5d9f6fb71eff1349ec29697a06eac133216f0296a445a44141fefee0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/GH_1.jpg?t=1795352581",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/GH_1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 36504,
+    "sha256": "b567b23edc546c9d378dce3b55eed66651411d59603ea9d36cefedfff1949450"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/GH_3.jpg?t=1795352580",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/GH_3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 26762,
+    "sha256": "ff92f2cd25ea3377be21b639b1e8db27671af8c8fd7a55fd92878fc5364b0b06"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/GH_6.jpg?t=1795352579",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/GH_6.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 73532,
+    "sha256": "193f21dabb2bbbef721f3385a74903ef7854efc17efd92eef67899e6f50b317b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/GH_8.jpg?t=1795352578",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/GH_8.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 116730,
+    "sha256": "593a0039a258b82efc08e2c6216a40429cafa0cbadd72fedd75a69efe581eb55"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/GS-750Q-1.jpg?t=1795352581",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/GS-750Q-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 23135,
+    "sha256": "97ed0fd9d70f992a751f3134d98fcdcfc5eaf0d5f4f3172011b2cf48381e0c3d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX10Q/LX-10Q.jpg?t=1795352830",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX10Q/LX-10Q.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 22778,
+    "sha256": "cfabbc4e12d0b890c5942a46b15a294f5b322ed9535a8fd2d4270dcf24ae255a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX10Q/LX10_H1.png?t=1795352830",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX10Q/LX10_H1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 93750,
+    "sha256": "bb92b45ebaa93724b27ac555068b098a71e2dbed33e5ca97f1ecabbfe359e668"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX10Q/LX10_H3.png?t=1795352829",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX10Q/LX10_H3.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 134760,
+    "sha256": "f25b7981f13b90d6f13bf85d5256e42bda86301373ebd7342849512c64882a57"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX10Q/LX10_H4.png?t=1795352829",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX10Q/LX10_H4.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 217274,
+    "sha256": "c26c7eea347f5f79d690727fa33e44654817f02e09cf850cffba96520fd9060f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX10Q/QL60B-G%20%281%29.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX10Q/QL60B-G (1).jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 21633,
+    "sha256": "342ff7eff9dc475a203b95f1c7bd9e45a15d708389e2205c61979e4e54a64b06"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX7R/H38B.png?t=1795353010",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX7R/H38B.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 501972,
+    "sha256": "bef3185ed090b91c9726072c4b923567cd628b36d49a4e12cf071f1eea9240c6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX7R/H38B_1.png?t=1795353011",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX7R/H38B_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 285704,
+    "sha256": "123e773824cfdb0098fe500286ef8f7f448123d52ab90d350535406265bad980"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX7R/LX5R7R.png?t=1795353013",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX7R/LX5R7R.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 69919,
+    "sha256": "b1b3cce29e697740b4bcd9a34fa82925f2dc72ddc019aea15ed8bb3c535fb84b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX7R/RC-20_1.png?t=1795353011",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX7R/RC-20_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 49876,
+    "sha256": "79d1b6b725dc9e11961eb90f2530572e39d861238f88e53cfb458b564f919a83"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/LX7R/RT30B-40RB_1.png?t=1795353012",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/LX7R/RT30B-40RB_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 187775,
+    "sha256": "9fa029fa34b5b0ee5cc4e01d104732d5e8204e2c6bc10fbf4b03ebf9051a5b14"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/QL60B-G.jpg?t=1795352580",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/QL60B-G.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 21633,
+    "sha256": "342ff7eff9dc475a203b95f1c7bd9e45a15d708389e2205c61979e4e54a64b06"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_1.png?t=1795353580",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 55983,
+    "sha256": "2b7d8a5dfc0a18bd62ab9b4fd424e81597845bcfed4a1b3a82c1e6b8ddbf7845"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_2.png?t=1795353579",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_2.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 157508,
+    "sha256": "7ea238647a81e726a06173968264dd86764897b69b3fda361c08863a2e5dc77e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_3.png?t=1795353579",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_3.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 119969,
+    "sha256": "1e345adbe0887232ed97fbdab122ab0a2fd5496edac389e8a83e581f263a4165"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_4.png?t=1795353579",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_4.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 164940,
+    "sha256": "6d590f5303788ea3526b9972a727b594083e4781bdb72fc120d3d843b1a1d21f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_5.png?t=1795353578",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_5.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 162657,
+    "sha256": "5a455b3172106c3fce046a1b65c51ee9d01c3bfa3fa9862c98953b3a063643b5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_9.png?t=1795353578",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_9.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 98178,
+    "sha256": "6ff842b623e690fe8266a3c0087e7feccbaaccd82b797a0ff8968a67959e5125"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_Case.png?t=1795353575",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/TH650X/TH-650X_Case.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 65544,
+    "sha256": "9d1e37b7974cbdba5d83217c81b00308edbd736121b12aeba9067e0d9b8081a7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THX2/TH-X2_1.png?t=1795353398",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THX2/TH-X2_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 51703,
+    "sha256": "b0ebe27bc9e229ba99c2228f17bbd7552e118c24ab933354998961ffc4c29e71"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THX2/TH-X2_2.png?t=1795353396",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THX2/TH-X2_2.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 264607,
+    "sha256": "4a121acf9013f783a149b461f8b7879e72c4fd56532c9b8cc995696b3697e135"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THX2/TH-X_5.png?t=1795353397",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THX2/TH-X_5.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 98367,
+    "sha256": "2c406a4d30109fd489e4bd2d2034c1e53e53362c9b3752d192204fbb0dd6c41a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THX2/TH-X_6.png?t=1795353396",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THX2/TH-X_6.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 64645,
+    "sha256": "199441183a07fcc57f5ab62ae09f0cfb34cde45fa1f5cd288b2f94f85e400da6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THX2/TH-X_8.png?t=1795353395",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THX2/TH-X_8.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 64045,
+    "sha256": "f7b177fb15cb33f99969c19d30766174abafafb59fd6b5fab7f800ecd60d126b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/RC-10.png?t=1795353207",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/RC-10.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 61718,
+    "sha256": "44d2b43bf7430f6dd4d1a8c3c819b3b38fc7ed0fd881667d29f3f24badfde197"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z2_1.jpg?t=1795353211",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z2_1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 19791,
+    "sha256": "bd84c5f089a6ef0b0c33ae6429bb648f3b3c9725411e1cc75222940711ed5490"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z2_2.jpg?t=1795353208",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z2_2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 61297,
+    "sha256": "e22e65765361c11bebda700d8c370c7badf8511a3fc8fc6cc06a7d21495b4ba9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z2_4.jpg?t=1795353207",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z2_4.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 71745,
+    "sha256": "657765b5380697538bc2b60c3a7ca5e231f5e4365ee1ecdde9f8ce987bf957a8"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z_H_1.jpg?t=1795353210",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z_H_1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 29036,
+    "sha256": "f68f39cdf5c582f7454acdf908aa2bacb6a09bd4a29aaa9dc584ebce8f9c3ab2"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z_H_2.jpg?t=1795353208",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z_H_2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 22707,
+    "sha256": "82f4270318ce819af97a24b496ff87c947fdef672544f7ded2c4305f993bede6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z_H_3.jpg?t=1795353209",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Libec/THZ2/TH-Z_H_3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 25519,
+    "sha256": "1309602b01a15d3cce541e32d155d727881064aa102480fdd21eda86a9c244bc"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-2.jpg?t=1764302358",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 30689,
+    "sha256": "5787bf787cb440e3808eb39b5cdb069553c9f0c5dacbc39c106265230cb434f3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-3.jpg?t=1764302358",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 42634,
+    "sha256": "81d557835a7f575b450a2e5720ca9bbbb3d38e2f8124b2a0808049c7b267b7d5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-4.jpg?t=1764302357",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-4.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 38377,
+    "sha256": "d6aa4e5a3142d6eeb3353ff2b2bc127cf47497675fe0fbcf9e31389ba4a318f6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-5.jpg?t=1764302357",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Lilliput-Q18/Q18-5.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 25632,
+    "sha256": "7c44fb34332a9497610e8d43a3ee64bbd728b4bf3324ce3b6a804768fac23ed5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/PVM-220-E/PVM-220-E-1.jpg?t=1764303397",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/PVM-220-E/PVM-220-E-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 60987,
+    "sha256": "a2c1a43a83af70e6cb11786e02655be2b3e0cdf1fca940fcbc360089dc5cc712"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/PVM-220-E/PVM-220-E-2.jpg?t=1764303396",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/PVM-220-E/PVM-220-E-2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 24722,
+    "sha256": "c32816c43a1cfb9fce2591f1366676a72541aadf9a8f06d11cf92c3132ab73f7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/PVM-220-E/PVM-220-E-3.jpg?t=1764303396",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/PVM-220-E/PVM-220-E-3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43950,
+    "sha256": "cc562455910ab70bd11eeae2f5bb7d79dca714af53f396924f877859180f6e17"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-1.jpg?t=1764304229",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 43490,
+    "sha256": "476067233ea836742b61f085bb420e775bbf131522649d39aa1b2a2b1bf33ed2"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-2.jpg?t=1764304229",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 60325,
+    "sha256": "71d64612f2c0c802b339a11fc8792d614e77a17d8aa5ac5fbc001f166afdc68e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-3.jpg?t=1764304229",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 56667,
+    "sha256": "d3130ef1c5ba7b7cb5aebf47ac79ea53f4ffcb279d6f2fbd7da2a50cd5c80e6c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-4.jpg?t=1764304228",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-4.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 24087,
+    "sha256": "8188748116712fec7b156baf76f36dece4db65f7ab6e00515e4b868565aba76f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-5.jpg?t=1764304228",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-5.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 29499,
+    "sha256": "09111c068a3c2a16aea859c77addb8ed78ef44366e4174a4520b09b8d5f17af5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-6.jpg?t=1764304227",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-6.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 50827,
+    "sha256": "a9a731e7e138f7e50e05653d0a98b803ea73db758b6c3bff2a76cc6837fcd86a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q10/Q10-7.jpg?t=1764304227",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q10/Q10-7.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 38566,
+    "sha256": "11b32fb6b369a42c63b3ff0895ef03df0cf10664cb5cec09e9863aba94c09c04"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/Q18-6__76918.jpg?t=1762918115",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/Q18-6__76918.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 46523,
+    "sha256": "347c17feab880af1dc127a54af01d98223b48c964606e8f983bec4d4b9e95199"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-1.jpg?t=1764305504",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 26414,
+    "sha256": "107d18fa75fc5567d31689f9eb4e9ef8b0bb312ca203d7eb56647ffcbc4c0b68"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-2.jpg?t=1764305503",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 29540,
+    "sha256": "89af91be8c50bb44cd25a3cdafdc1bb084ca12049c4d0aac27fe79518cd280ca"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-3.jpg?t=1764305503",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-3.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 35458,
+    "sha256": "5beea12faca9abf395fcc894861d1132c82fb3066a1309cd031de7f8e01a075b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-4.jpg?t=1764305503",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-4.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 15906,
+    "sha256": "fee21b9579cc493dcc294e5774b96d055609abde99b0fa43b68a5c802aa3285b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-5.jpg?t=1764305502",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/Monitor/RM7026/RM7026-5.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 28416,
+    "sha256": "4f02603fbd61a38226bf9d2582775ab8b686cff1d0049dee16674e093e6a4ecb"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/SOTM/sMS-200_F.jpg?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/SOTM/sMS-200_F.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 58058,
+    "sha256": "8edd0d731d3bfa5ad4ce24729a84cbc6ce150454c56f2ca12a127b37eef1bd28"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/SOTM/sMS-200_R.jpg?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/SOTM/sMS-200_R.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 54439,
+    "sha256": "d700f30c89ff75ca4012ab786c23ccb9335e3d1dab891ba22f1c5791d44f6114"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/SOTM/sMS-200ultra_F.jpg?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/SOTM/sMS-200ultra_F.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 77299,
+    "sha256": "89f32767c14698f9047b44898fc9e184c6068537d284ac24ade55006ed38f52d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/Products/SOTM/sMS-200ultra_R.jpg?t=1753148749",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/Products/SOTM/sMS-200ultra_R.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 84201,
+    "sha256": "892e0dbaef88d2c0fe4e3ae2d95e4908f391de8e27cb618090f2fa50b643395c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SDSQUAR-016G.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SDSQUAR-016G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 69338,
+    "sha256": "e65a4e0f769dbd1fc274e590870d9a4e7dd23c2d04c2110be7a31a856a639244"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SDSSDA-240G.jpg?t=1514258869",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SDSSDA-240G.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 30230,
+    "sha256": "bcb1ee5d4bd2400e8e25f4a0865a322379c36be95c601b9a8249047484259423"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SDSSDH3-xxxx.jpg?t=1514270830",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SDSSDH3-xxxx.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12920,
+    "sha256": "3d80d6aedacd8176c2e7a2f2af0bbfb5d10197321ee1eaa26decf5b67c2ed8e1"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SF-32P.jpg?t=1520592598",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SF-32P.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 98849,
+    "sha256": "307e8625020c1700985d4f2678da008180b5717878932c7214438e207793d643"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SF-32P1.jpg?t=1520592598",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SF-32P1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 69695,
+    "sha256": "eacf13221fca654ee1d8ae2d15cba64579b0c0051ef2c401b8a2551a4d63ed1f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SF-64P.jpg?t=1520592598",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SF-64P.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 99025,
+    "sha256": "4acbd4a167f1319d2b5fdc44397177ebf9c4592ddb5da4ac8ffbc86664e1ff9e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SF-64P1.jpg?t=1520592598",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SF-64P1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 73573,
+    "sha256": "b83b50587e328095f3c53a8e9c9ab3af04bd02f61a5a25a331bd22ffa2e4b3c8"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SF-G1P%281%29.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SF-G1P(1).jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 83942,
+    "sha256": "701c27953cea8fea1d79a362922ae5e8c16f39f4b9719c8d76229579e145188f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SV-GS48.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SV-GS48.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12725,
+    "sha256": "0eb2633606926a063243ec0020acd55409d955ae4282532419859a7eedc3d70b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SV-GS481.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SV-GS481.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 15988,
+    "sha256": "74d0cbf6495fc35950782d777cf592ec3b318ccf00489846204fc3b8c9f856aa"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SV-GS96.jpg?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SV-GS96.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 47222,
+    "sha256": "7f6c40cdb1640fd0844a913c87f011adcbc477458ebaf1e468b85d0f9e234ad4"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/SV-GS96N.JPG?t=1513936920",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/SV-GS96N.JPG",
+    "status": "DOWNLOADED",
+    "size_bytes": 15327,
+    "sha256": "052eb3a15a987272264a7db1a72bf12fff1f7523d54f995ceb659dae31d1ed51"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS10.png?t=1753148740",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS10.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 85112,
+    "sha256": "84b5aa67acb43187ae347cb2d19881ce81635b70d45cb07feccedf18443fa360"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS1002.jpg?t=1537415924",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS1002.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 52432,
+    "sha256": "44cd1f7819daf7478153b44ebb9efbfc1bb6268508122d5becdbce3cd233d08b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS1003P.png?t=1753148743",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS1003P.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 65035,
+    "sha256": "a8dcb805a3d296af316b5f01ac4fc0f4bf8847655656cbf1c7ee54c5bf4c4497"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS1004.png?t=1753148741",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS1004.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 36975,
+    "sha256": "966579381372273bb7e2b9026e26143b7bf0548746cc7d5c0a751f8bfbcdb22d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS600.jpg?t=1537351583",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS600.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 14866,
+    "sha256": "4c033055d583f531563324703dfc8e5331c0193ae01ba0dcd05a4c369c3df761"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS602.png?t=1753148742",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS602.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 73785,
+    "sha256": "a5ea7631ec526ea027566b8c004a5325f07348893dd24e92d0913d06e21b3a04"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS603.jpg?t=1537351584",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS603.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 25116,
+    "sha256": "fb28efbd88c37ed92c96092091c331961ad375ba9db6c408fc873376067d7585"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/VS604.jpg?t=1537351584",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/VS604.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 48861,
+    "sha256": "8d542ad55ce219bb20336c07382137b2785cdeeb38eca0feef326bec8c2a375d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/YT120x120.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/YT120x120.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 1036,
+    "sha256": "3fd48106624e03515e24d38bd0b258bb21476b53e677cf504e8fd015bc6825c5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/bat-dis01.png?t=1753148745",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/bat-dis01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 57997,
+    "sha256": "b18cf8dd2dd7f2632e89de356c68a4bf0df35685a238effe8d572154ed67ec25"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/bat-dis02.png?t=1753148741",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/bat-dis02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 22784,
+    "sha256": "6e4fa7dd315bc7e25741b956eaa58e24c9686e461a6636453e174ea0e2675e3e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/ez-con.png?t=1753148746",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/ez-con.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 54159,
+    "sha256": "09b75dd46abddae12cce6c4aa2457200bd394c56103157e2dc2099e1bf52f621"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/ez-dis01.png?t=1753148741",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/ez-dis01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 25074,
+    "sha256": "6ac178043310792ca94d93af8d1f05d8ae01cb402043b9a6ee3ec09a95bcda87"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/ez-dis02.png?t=1753148741",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/ez-dis02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 13940,
+    "sha256": "52158e96c6d5c8a74e6da33eda68a06342decb157b3d71e763c908796835d954"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/ez-dis03.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/ez-dis03.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 45277,
+    "sha256": "7aa823534060df5a2fc201e1a40126a10601e70d4e39eb19e3af4ed01fa5a850"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/ez-hs.jpg?t=1537522799",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/ez-hs.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 21884,
+    "sha256": "3e8bef5d464d6e79af29729cf73b342bd742e911959d88364dc3fc3bd33c2b5f"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/ez-sh.jpg?t=1537522800",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/ez-sh.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 19943,
+    "sha256": "de4878c62c739d8ab9336352ed66d4269c90334bcc4f895dedb065ebeef19c1d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/hd550%2001.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/hd550 01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 31512,
+    "sha256": "8b6d4c6ae5382202b89bc6f03d589413618799f18b5b0e3c0f8c6dfc01f2f1a3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/hd550%2002.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/hd550 02.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 13544,
+    "sha256": "0a735a333b9dcbcc2dcae1b358ca1cd30583c2ddcec26389427be71164f0e185"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/hd550%2003.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/hd550 03.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 46813,
+    "sha256": "ab999e32d0bc99cb0000c071a80c1a69b9fad963d9561725b222782e30caa049"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/hd550%2004.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/hd550 04.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18574,
+    "sha256": "b817821484273ccd68bf86f9edbad77c706ec1809912ad958db84f4b55045c92"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180710182326-1.jpeg?t=1531221812",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180710182326-1.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16821,
+    "sha256": "a6c9c2fd63201515f2af79ee7fe30cbb727b55f07a892bdfef8eb87732e6ec7d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180710182326-2.jpeg?t=1531221812",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180710182326-2.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12052,
+    "sha256": "e170b767ae6b4ce9c23128547b12e6f09bd76bbff7e89817ec26be750b30d853"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180710182326-3.jpeg?t=1531221812",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180710182326-3.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 24304,
+    "sha256": "4e175f50795999f8d238ffa31ce46c72ee605192e6f78b30287fd6ea3f4443e0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180710184524-1.jpeg?t=1531223130",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180710184524-1.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16754,
+    "sha256": "0a716ad4110dba5b952774df519615fadbc8f56f9ef92f5757e2612a41832ef6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180710191641-1.png?t=1753148742",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180710191641-1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 25251,
+    "sha256": "b214f595951a450ae9df0de21c28bd7d72184071d79f2b69c095749310b1641a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180710191641-2.png?t=1753148741",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180710191641-2.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 33281,
+    "sha256": "86065da74f4fbc63fe916573a211d248dbee1c145a060a6272e4afbe86d32b85"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180920113732-1.jpeg?t=1537418250",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180920113732-1.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17251,
+    "sha256": "1ba4154f2ce9f6a8b883ada6ae2fe251cf715150295cae9d77ccb622006bf3c7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180920113732-2.jpeg?t=1537418250",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180920113732-2.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16690,
+    "sha256": "eec44f5df539bae71020663cc27f545632680ce75da64fbe91d01fd607e759e6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180920113732-3.jpeg?t=1537418250",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180920113732-3.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20383,
+    "sha256": "c760cd5d26dbccbbdfc67eddff55128ad2ae2db14946ef068e8f9e7a786f4207"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20180920113732-4.jpeg?t=1537418250",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20180920113732-4.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20020,
+    "sha256": "6937bc336401a2b50bd6deade3b997fb6b5d8e40d58d50dac190243dbee69378"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181002155851-1.jpeg?t=1538470730",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181002155851-1.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 87094,
+    "sha256": "73db2818e3fe810bd82e917566d2a2d3039f6af827c0e7fcf3847c4d778e5cf5"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181002155851-2.jpeg?t=1538470730",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181002155851-2.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 77157,
+    "sha256": "638533391bca5e81468c1cb1f11513b4490853f51a241e55876464c0ad096bdb"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181002155851-3.jpeg?t=1538470730",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181002155851-3.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 87347,
+    "sha256": "a6f125b9756453cb833a5bd0b381bcc361d5b2971bd4ff13b425421abadd68d1"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181115120938-1.jpeg?t=1542258574",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181115120938-1.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 373407,
+    "sha256": "a0aa2487bfb35a24e8aaab589bf3db8058e5f161b93bee99efdac3249aa969b4"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181115120938-2.jpeg?t=1542258574",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181115120938-2.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 55085,
+    "sha256": "f40b2f9af8d4ea568cf0515060142a38046e56f1af825e16173ac483e2da4b88"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181115120938-3.jpeg?t=1542258574",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181115120938-3.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 594974,
+    "sha256": "96e6c03cd3701259c868760d1932c4709c43cd772e01b83f61423a06ab785467"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181115120938-4.jpeg?t=1542258574",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181115120938-4.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 456921,
+    "sha256": "87b816dd87c7f991bbd511a5e22568f880280a6b2db6168035540e2f93d84540"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181115133215-1.png?t=1753148743",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181115133215-1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 100738,
+    "sha256": "6710baee124d974c209df18b46ef36eca66506d8272223bfb26bdac613e9063e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/image-20181115133215-2.jpeg?t=1542263531",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/image-20181115133215-2.jpeg",
+    "status": "DOWNLOADED",
+    "size_bytes": 103584,
+    "sha256": "979921758720d109b86085f809d9e3309fde76201b5036614e993981bf6e0bdb"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/insta.gif?t=1698045721",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/insta.gif",
+    "status": "DOWNLOADED",
+    "size_bytes": 900955,
+    "sha256": "bca4f8f1be78bfe655f93494aa4e7dcf719dec55ffd68f439ba0d49926435141"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/logo/vmix-logo.png?t=1795337558",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/logo/vmix-logo.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 4444,
+    "sha256": "7b4cd39875a5ff088ebc82b2ddeb8da398bd00644733c5b6b0352cf3a5b2aa95"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/logo/wms%20logo.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/logo/wms logo.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 87805,
+    "sha256": "fe612157db7d10ac1e6212a261a08bfa2b5ea86aa0e69d9a1d1d83ab22f416ff"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/logoBNin.png?t=1753148747",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/logoBNin.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 31774,
+    "sha256": "318ac416f5b6c125a62a23846822f01fb1d43a5124a091dbe4579c79f38d6dcd"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/logoBNli.png?t=1753148740",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/logoBNli.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 32997,
+    "sha256": "1fa97b2080d37d829905b6f5d0f8bbfef4f0fff87bc3127b527bf9284fa4c436"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/logoBNlu.png?t=1753148745",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/logoBNlu.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 99327,
+    "sha256": "7385ad3636ecfcf8349ea809d7baa89aaf407cc5f58e452ce37b6de6c85fe44b"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/logoweb.png?t=1753148743",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/logoweb.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 18818,
+    "sha256": "c90cc6abcf8b70066b6aea2403cceb45a4307c81d98e60bc9ce5ecdf19b4a57a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/twitter120x120.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/twitter120x120.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 1431,
+    "sha256": "badc37e7fd8cea87fd9bba58fa8549247d1c820bdb62d9395a50f6639df6690e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/zalo.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/images/zalo.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 3588,
+    "sha256": "c55c72f4894b8ce2fd82802bd3fbf8e262d37cb78e57895b69dc42881ed43fb2"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/15140073844214_SDSDXXG-032G-GN4IN.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/15140073844214_SDSDXXG-032G-GN4IN.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 22478,
+    "sha256": "800ac52a05df4c2f36436f94f10534d83ee993b3cf3942dbafeb9af7f88ca9e7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/BATCoSA.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/BATCoSA.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 19860,
+    "sha256": "264736e29f9395b8127344cb820b56168fdab58dd4b9f8a2beb35082359339c4"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/CastN802.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/CastN802.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 9950,
+    "sha256": "5d25ab2366b189d3dfd3eb67c957d475f189dca62db5d85a1875b73bdc8794f4"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/DTV02.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/DTV02.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 9837,
+    "sha256": "f76879431379eb60052cfa648960be1ff16aacc629d74b41ca2d9cd218a4eba7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/EZ-AS.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/EZ-AS.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 13576,
+    "sha256": "15ec6450b9b3346e1e4cc1d7b1ae7fb80ac21736fdb07f54f6ae1dcb61ca491c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/EZ-Pro%20VS4.png",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/EZ-Pro VS4.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 16433,
+    "sha256": "da20f658a3fa9312b13b2e40af008d7b6df21477a1da07d9a2720810add5b4ed"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/GA-26A401.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/GA-26A401.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 9804,
+    "sha256": "f4e267c1496d736d0f45246772eb66a6253f00ab8525c6860faae494ebdd20c7"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/GA26C401.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/GA26C401.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 9905,
+    "sha256": "7a09f66187caec79036e1dfc7ce2d0655ece3c3137d4c12f541fc8e361299a6d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/HD%20Enco00.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/HD Enco00.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 9634,
+    "sha256": "47b7af99531bb8b86ac7442a2614073b6cd0af104c5ddb6a35ab2fdb9f745690"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/HFMP_KIT.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/HFMP_KIT.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 5525,
+    "sha256": "18b81a4e9c06db010e5944366b90af5f11937c4f68f83f9827d47a7c73a75ec6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/HJ14ex4_3B%20IRSE.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/HJ14ex4_3B IRSE.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17880,
+    "sha256": "a29063869389973d6520c7b47bbf4c8960dc667e36996b50d42fdd3e0fe5d25e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/HJ18ex7_6B%20IRSE01.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/HJ18ex7_6B IRSE01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 13936,
+    "sha256": "2b97915a5c51dde470a19f6403b0b8efbfc4ff7d25cf52d80912e15b4410869d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/HXR-NX80.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/HXR-NX80.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18267,
+    "sha256": "465a4ff5cca4711a5ce2553bb71a1631d4536df58e0676240b9b1c6a900a963d"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Insta360pro00.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Insta360pro00.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 10779,
+    "sha256": "e6c595ad7f43d31f075e07ae66fcbae75f4517141551b75f3ba9ce9ae5d00a20"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/KJ10ex4_5B%20IRSE.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/KJ10ex4_5B IRSE.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 13105,
+    "sha256": "63d524a65c7df351ba9861481cd9b9df428833af083ac028506bddb27a9d3812"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/KJ17ex7_7B%20IRSD.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/KJ17ex7_7B IRSD.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 13786,
+    "sha256": "5ad32d9f83cdefec70eddb267e1c25d54c33bd46f67e4df82a05ae58f883f238"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/KJ20x8_2B%20KRSD01.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/KJ20x8_2B KRSD01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 15775,
+    "sha256": "86f5eacb7188b35bf532acf87e13444bd80f6297ca64defaec753b09bce686cd"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/KJ22ex7_6B%20IRSE.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/KJ22ex7_6B IRSE.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 8493,
+    "sha256": "e7f0f4ca9740d3c1f4b18ecaa5309023c37e64b12f8f3ee0358ee86104e93c10"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/One01.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/One01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 19574,
+    "sha256": "761099297ac3ef006ac16d47395797af07f0a26a934d5e90ad7bb7679ab8c1a4"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/PXW-Z90V.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/PXW-Z90V.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 18253,
+    "sha256": "72fd0b96246f538a1df9cbd1b0493d1a9ac007e927b1f6402a1d927d462fdf64"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Lexar/SD1000X-32G.png?t=1753148722",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Lexar/SD1000X-32G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 19956,
+    "sha256": "b6d7bf9ce2f703be14dd2d6972001c4d3849ea186d18e107a30af67a9e809680"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Lexar/SD2000X-32G.png?t=1753148722",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Lexar/SD2000X-32G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 26056,
+    "sha256": "fe060075b7d0116d495f7f073abc8441141167a7ced8ce837e811242b40c0fff"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Lexar/SD633X-32G.png?t=1753148722",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Lexar/SD633X-32G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 23619,
+    "sha256": "f9a15540bb12dd573c165a49a6cfc5dd7fe10bb473d60ab7480594b46cb4fa95"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec-G3/TH-G3_4.png?t=1753148721",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec-G3/TH-G3_4.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 10944,
+    "sha256": "cfa519cf16d675334bae3c24fe16c97235b10841784e9652557127ac68b188da"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec/GS-750Q-1.jpg?t=1795353559",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec/GS-750Q-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11030,
+    "sha256": "e53b0a00ad96c6812d9656facb5ffa443c1367320f7a6772be87b1dcf51c5ca0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec/LX10Q/LX-10Q.jpg?t=1795352943",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec/LX10Q/LX-10Q.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11010,
+    "sha256": "adff0bfbbeb9523442ef7bfaa4153b5264e2a5e55eb9bc822fc4d8abce3f6091"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec/LX7R/LX5R7R.png?t=1795353183",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec/LX7R/LX5R7R.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 55740,
+    "sha256": "8f861785bd3fc9b90c465dbe59b945e2e532b57743350f9aa019ed53c2e2660c"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec/TH650X/TH-650X_1.png?t=1795353580",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec/TH650X/TH-650X_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 51432,
+    "sha256": "8d5c8602cc98baf52bd0de82d94e7ccfb490900ba175314ee7ba5e2594bff472"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec/THX2/TH-X2_1.png?t=1795353553",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec/THX2/TH-X2_1.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 42797,
+    "sha256": "40e5148df759001c13b3fac1637c00392524147a0c8c83240766496a86cc7ef0"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Libec/THZ2/TH-Z2_1.jpg?t=1795353369",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Libec/THZ2/TH-Z2_1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 9837,
+    "sha256": "ce9c64c0fff2b9b2467e174b11b91529143ba4d44927d49bf2f231d05b0fe478"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Monitor/PVM-220-E/PVM-220-E-1.jpg?t=1764304205",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Monitor/PVM-220-E/PVM-220-E-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 22808,
+    "sha256": "c12cc1430180c431f434ef32c743e3006129f55196341d72834b2b4973026866"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Monitor/Q10/Q10-1.jpg?t=1764305481",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Monitor/Q10/Q10-1.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 16249,
+    "sha256": "8cc6fe7131eaa5bb2bbffd05c50303a41d6c8d26a21b35af14bf13c4efb55ae9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Monitor/Q18-6__76918.jpg?t=1764305484",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Monitor/Q18-6__76918.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 17918,
+    "sha256": "8691a90d8077fe4b67fdbb2357ce48f059c3bbbed44bd2f45500c59755f5fb1a"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/Monitor/RM7026/RM7026-2.jpg?t=1764305504",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/Monitor/RM7026/RM7026-2.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12312,
+    "sha256": "202ae8fecee5c5250a10c75b960475b92d890081710fecc909673caa1e05eac6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/SOTM/sMS-200_R.jpg?t=1753148720",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/SOTM/sMS-200_R.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 6454,
+    "sha256": "ea4d75cd87a351a46962db10cea68a2c3e78105b54449416cf9f29e74666588e"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/Products/SOTM/sMS-200ultra_F.jpg?t=1753148720",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/Products/SOTM/sMS-200ultra_F.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 8937,
+    "sha256": "70fdb985b62bc2f6cf834a53b5dc0c6c4baf624914a311cca682c1060329a887"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/SDSQUAR-016G.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/SDSQUAR-016G.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 30295,
+    "sha256": "f9e04e85c00edac96e88e02bdcb1cad8823572683bf9ebdf50913ca8ec3b13df"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/SDSSDA-240G.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/SDSSDA-240G.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 11060,
+    "sha256": "28448f418186224d8fbdb722fb8b413ac28103215647bd86117fbbb7ea778592"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/SDSSDH3-xxxx.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/SDSSDH3-xxxx.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 9926,
+    "sha256": "02261fea20a0ececb06745e33d164ccc33b5c1f2c42e51b10891600f9d8599a2"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/SF-G1P%281%29.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/SF-G1P(1).jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 21036,
+    "sha256": "ee9cb14de5531714077acbbb9f3ba062d84d9a23c932cfa91c04210fb91a71e6"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/SV-GS481.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/SV-GS481.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12863,
+    "sha256": "300e050c539d0aaeb435c8933022e6fb65a64339a48f058b9d8290591dbfecb3"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/SV-GS96.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/SV-GS96.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 13881,
+    "sha256": "2bd7612fbb8d5175620916e7a1102bf917ab2f8cd914cc1ccc18a24c82bb3792"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/VS1003P.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/VS1003P.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 17053,
+    "sha256": "8a25ef7d80459874f1f0d50f812bb163210005000a74b5013752588bc61ffcf9"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/bat-dis01.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/bat-dis01.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 22370,
+    "sha256": "ee1335f06586ff17a93c8ec1c9b43576261433321bc86040e4db3b40452e18bc"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/ez-dis03.png?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/ez-dis03.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 15848,
+    "sha256": "6420381805e13eb62c2e3db51f8ee5eb47e390f79a51ec5fcf261e6b3f4c1ef2"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/ez-sh.jpg?t=1795339026",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/ez-sh.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 12582,
+    "sha256": "ce50476d0b8e29330089faa97f389d6a844ee34e542ad50506d6d09e4cf8e484"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/hd550%2001.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/hd550 01.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 19790,
+    "sha256": "438e0d9177b2c0ae0f13235484ca2ddd9534443a2139730070d835ece91ea0cc"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/logo/vmix-logo.png?t=1795352538",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/logo/vmix-logo.png",
+    "status": "DOWNLOADED",
+    "size_bytes": 7594,
+    "sha256": "fc8a46f2a81cfffd7b705c0b1e2318ef21fc94ab8a70faae484b1697e9837322"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/thumb_images/logo/wms%20logo.jpg",
+    "is_internal": true,
+    "local_path": "datafiles/9038/upload/thumb_images/logo/wms logo.jpg",
+    "status": "DOWNLOADED",
+    "size_bytes": 20966,
+    "sha256": "0f796424e18a43517040ba54a689fe41bf0da09873896378311d7f475e3e8871"
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s20.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s21.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s22.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s23.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s24.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s25.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s26.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-pic/lspx-s2s.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g2.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g3.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g4.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g5.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g6.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g7.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g8.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.hongnguyensc.com.vn/Data/Sites/1/media/2019-tintuc/sel200600g9.jpeg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_3-1.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_3-2.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_3-3.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_4-1.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_4-2.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_4-3.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_4-4.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_10_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_11_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_1_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_2_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_3_pc.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_4_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_5_pc.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_6_pc.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_7_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_8_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.libec-global.com/products/common-pic/TH-G3/TH-G3_f_9_pc.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/287b93f7baf24104894f786c2f957ff3.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_66cb3e250b68.png",
+    "status": "EXISTS",
+    "size_bytes": 74488,
+    "sha256": "9ad2f5b51e20ec6b7317d51aa8b250ceafd85e1f0f2d0f422981d6ed3d5aa7ce"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/309a36c4466f369debc568fe5a344849.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_964f0bdf2583.png",
+    "status": "EXISTS",
+    "size_bytes": 81623,
+    "sha256": "8e1d84b92e6cbe46ea038e702d26d44424522b247e4fe38e7fbaed66afb15e23"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/44838ebcda17473c6b8d6af50ef18e03.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_7c7c9e014e7e.png",
+    "status": "EXISTS",
+    "size_bytes": 300177,
+    "sha256": "262700de48fb8d9491e1a3f7b177520034f41351e81343ff314c796f6e6094f1"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/45d0e81777321e1d79cd47d18df8acc7.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_db1012ff8a50.png",
+    "status": "EXISTS",
+    "size_bytes": 82110,
+    "sha256": "24911543ec8c87519b0a663b1ce2da9a802f3d807ca012af83f03f5735e2361e"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/570f2a2bd06ff0add6d41344ea6627c2.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_a37bc81a0ae6.png",
+    "status": "EXISTS",
+    "size_bytes": 81406,
+    "sha256": "0b780672a21103f9ad437982c99dcd6ad39e5d13ca2527630197d759ce14095d"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/8251eabb04e06c4c0f3fa81f12cc899c.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_6ba51f61e213.png",
+    "status": "EXISTS",
+    "size_bytes": 1388639,
+    "sha256": "fc7cf04f8d226e7c95395aa4c26ecfc3d92d3e78032b8ed473047789341c0b07"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/874bdb4471b0fe2502637eb304664c7b.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_cdece4c5f54b.png",
+    "status": "EXISTS",
+    "size_bytes": 62224,
+    "sha256": "b183ac1017ea407f993e2e4b94091d5d65321bf14fe2a3e2ee12b01aadf04e36"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/9876be9641ccc2f730b0960862086c03.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_156ab399159e.png",
+    "status": "EXISTS",
+    "size_bytes": 70173,
+    "sha256": "1c136247909da95b28918a6fbe85bdb92bdbc8d72870925d5a9c3f69fb8913ab"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/9a771ee06441b19c01d34b16394b7dcd.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_71e7b47da9af.png",
+    "status": "EXISTS",
+    "size_bytes": 62872,
+    "sha256": "97123ef4b4284bd31dd255b0227266bf2c5416539dc203cb14252f4916f40999"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/a23a386f357c781bcd03722bec6e2696.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_2da256d18be6.png",
+    "status": "EXISTS",
+    "size_bytes": 71425,
+    "sha256": "e74b7be0a2015022ec3aff4efee925d205385cc1059ab7d60b6b3769d2d976ca"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/b3dbe6ac2bc5a1826303f38342dda042.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_3cd8c1eca671.png",
+    "status": "EXISTS",
+    "size_bytes": 151802,
+    "sha256": "43e0eb15d99c5f576c2820d6abbc261d9071de235b8b81089651c255b72edf1d"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/bf33aa604bed75642d06daca88d9c4b3.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_0714c99ed03d.png",
+    "status": "EXISTS",
+    "size_bytes": 105612,
+    "sha256": "006ab2120ab6e2d2a1c00731951700a12a0a1d3b1f2d362d5f08ea5e2509da11"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/cec6d76af0e04a4f0eb1a22f24893c50.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_66296e730f4c.png",
+    "status": "EXISTS",
+    "size_bytes": 84815,
+    "sha256": "8c5ed6e7ecb9ca637f2887c0d7289dd2fa2de43449bcc9fe4cdca1463d28b6ab"
+  },
+  {
+    "url": "http://www.lumantek.com/boardUpFile/f398011469579bed79e0c5e1b020ca21.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_608f54b05966.png",
+    "status": "EXISTS",
+    "size_bytes": 88234,
+    "sha256": "2dfb2b33f3e0186dd17e923643986c88f29196e6fff1faff0def258cab0eb689"
+  },
+  {
+    "url": "http://www.lumantek.com/upload/product/5603105719contentCGERmini.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.lumantek.com/upload/product/5630181553jjjj.gif",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.lumantek.com/upload/product/expresspci.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.lumantek.com/upload/product/ezpro_content.jpg",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/01e0e9b918771c974c00853dbf291dd2.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_e7eab2901c96.png",
+    "status": "EXISTS",
+    "size_bytes": 86662,
+    "sha256": "acbca4b3b5660a714d23a8df2c59f69d52775e4bda12ee16d588e6f37a5d088f"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/12657d028b4d8d41c35a9dbeb2584f6a.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_b52be43bfd05.png",
+    "status": "EXISTS",
+    "size_bytes": 171326,
+    "sha256": "1b9fd23f2bc110301e4c129fcf785261efda625fdc642e735f988ad60294647b"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/13488520aa38732858c0b80740392ed1.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_0e2530718682.png",
+    "status": "EXISTS",
+    "size_bytes": 193159,
+    "sha256": "a65556b47d1be99c215e32328772e3ea6b56e6a49961fafdac4f8cb7b363cfa6"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/17e5bb075e6893dd2d9d75a4d12d8dc1.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_9e0853ce0d4a.png",
+    "status": "EXISTS",
+    "size_bytes": 238850,
+    "sha256": "10e200c2d65eb39e5c58343c2175de5217411cd24965d646617fcecf0f428750"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/2df87c52219672154cd5329bbdd79410.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_2550e20c95a6.png",
+    "status": "EXISTS",
+    "size_bytes": 344182,
+    "sha256": "211d47319d1870bb64b29525a12fd415005126317970eaf0cec0f5121ac4b9ee"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/2f9e00ec71e677fb4ed370a2faa6e710.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_046da5ba24d8.png",
+    "status": "EXISTS",
+    "size_bytes": 745092,
+    "sha256": "19beaf278922f9b229e6bc7aead70d39cbe7100f25b4c96229bede8a168e6054"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/56681a7406ede91aebbe764692426b49.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_290a9254c472.png",
+    "status": "EXISTS",
+    "size_bytes": 304011,
+    "sha256": "639848d3d53456e8d1a987c090042725f581fef83cba3d09572be1ce2d580bfb"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/60771969f26a6afabd97c2c2c6e1d8de.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_fcff359ef9b4.png",
+    "status": "EXISTS",
+    "size_bytes": 203260,
+    "sha256": "dc8e8735cefe39806dcdd233e2833e2711c92e97a978f47a1c84a72928d4b329"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/7c5af4c1172f5f1817d9655d460a5a9a.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_35256db7446e.png",
+    "status": "EXISTS",
+    "size_bytes": 160629,
+    "sha256": "915b8d0e440705f2fb85114a794e878a1885c9ac056a6062af9e2ec655917ac9"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/7fe8e967baae2e1ebc9aa9ab3f90ca0a.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_5b8a8b4b6ee7.png",
+    "status": "EXISTS",
+    "size_bytes": 149153,
+    "sha256": "33b788d9c46671ecb932c63b7e14f4963e7a99b6136f854b02772c04da1651b3"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/8a8312440bd34b54b609e437470add7a.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_340dd610c5b4.png",
+    "status": "EXISTS",
+    "size_bytes": 231003,
+    "sha256": "abe5d7171d757c3c76f6bee7fb1df9bd2fcbb518b5bae7e5ef1b46af79b6118a"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/9dda62db30ad70f897baa85fde132926.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_39967c7420fa.png",
+    "status": "EXISTS",
+    "size_bytes": 535022,
+    "sha256": "fe84f94fe8a5f4a874fb9614bed23d8a0a12967efe230b9e6e7c123dc73dedf0"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/e6e15663ad52f4d024cd982e54c834be.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_b64d166da8e0.png",
+    "status": "EXISTS",
+    "size_bytes": 280875,
+    "sha256": "b4643aca12c970f6beb46897c7dfd96bcaa6fda4ffac8b6a151194e71ef96f3a"
+  },
+  {
+    "url": "http://www.lumantek.com/uploads/product/ef043e698d1d82f4a0579670cf92436c.png",
+    "is_internal": false,
+    "local_path": "media/external/www.lumantek.com_0b49594c6a66.png",
+    "status": "EXISTS",
+    "size_bytes": 102234,
+    "sha256": "85dd1468fd39466c442629576787713417c7d573375fbb05b5935d70ef0dea3d"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1BkDhdQ.HL1JjSZFlq6yiRFXaS.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_5ce52cf9e043.jpg",
+    "status": "EXISTS",
+    "size_bytes": 28658,
+    "sha256": "ad0183c1ac6ce7c44d9f586db3531c42c901bb5071433bf50c44ad4522d5d6a3"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1CRfKb5IRMeJjy0Fbq6znqXXab.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_6a354c4bf47c.jpg",
+    "status": "EXISTS",
+    "size_bytes": 53144,
+    "sha256": "1efc6be5b3fd88515f9ea4b955fa36834fcc245dff4c2833fc17b17de08f0ed9"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1GI5_dKEJL1JjSZFGq6y6OXXaH.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_d902f3fe66f0.jpg",
+    "status": "EXISTS",
+    "size_bytes": 167216,
+    "sha256": "1f0ce9c65c4e5e321914cd8bd9ec3c8c2a0dfafa135a26585047848eb16d0ec3"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1QR9zdi0TMKJjSZFNq6y_1FXa6.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_7a379f116460.jpg",
+    "status": "EXISTS",
+    "size_bytes": 51114,
+    "sha256": "00e353996a8fde7946df3f8bd9cc2d9fffc6bb541fe0e12a4fc7eebb37049be1"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1U6nQb_ZRMeJjSspoq6ACOFXaj.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_a6161aef5e82.jpg",
+    "status": "EXISTS",
+    "size_bytes": 67942,
+    "sha256": "f871db73963913442d364ef1a4d1560b23f09c68e89d41b2095bc7eb1fe9fbf3"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1bti3dUsIL1JjSZPiq6xKmpXab.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_1692022ef43c.jpg",
+    "status": "EXISTS",
+    "size_bytes": 32252,
+    "sha256": "cd2d062bac0f344276588585a75f877a3e72a805e4e36ec39cbe19d456082c4f"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1bwLOb.gQMeJjy0Fiq6xhqXXa9.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_87871dee3be4.jpg",
+    "status": "EXISTS",
+    "size_bytes": 150886,
+    "sha256": "2ae2f3b32ddbba150f399448827bda0246ca864ca5f5025c01376364291e09e9"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1dSezdiFTMKJjSZFAq6AkJpXal.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_4dbb1fa4f643.jpg",
+    "status": "EXISTS",
+    "size_bytes": 195170,
+    "sha256": "88aea23539d05dd15fd387a267d75f61f2ae1bdc0991d53b9ffef49091875245"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1m7oybU4WMKJjSspmq6AznpXai.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_574a1c823124.jpg",
+    "status": "EXISTS",
+    "size_bytes": 122130,
+    "sha256": "822de5663e702736ad8a1a39232f2eef731a23132dc2f6f310bdfb0d9b29e5a3"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1sBmjawb.PuJjSZFpq6zuFpXaW.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_f826aa330d8e.jpg",
+    "status": "EXISTS",
+    "size_bytes": 94310,
+    "sha256": "89d0f0236d8b3016eebb962ba626f82e979ef25f3af014226b995923b847fc1f"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1tBCzdiFTMKJjSZFAq6AkJpXaN.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_3353eba5a4d2.jpg",
+    "status": "EXISTS",
+    "size_bytes": 63088,
+    "sha256": "903fa3e17ca4ec9caf87b36e843cf759a63b6b8d86189bf6652ab7b603fb5543"
+  },
+  {
+    "url": "https://ae01.alicdn.com/kf/HTB1tBvKb5IRMeJjy0Fbq6znqXXaE.jpg",
+    "is_internal": false,
+    "local_path": "media/external/ae01.alicdn.com_ef7df42d54fe.jpg",
+    "status": "EXISTS",
+    "size_bytes": 180586,
+    "sha256": "090f6ac2b769900b80071f50b913d61ec814350b4e83ae34c0875351bf52187c"
+  },
+  {
+    "url": "https://i1-sohoa.vnecdn.net/2020/08/03/bluezone-1703-1596425979.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=0Eb_qjSBfqH-QK0riF2L2A",
+    "is_internal": false,
+    "local_path": "media/external/i1-sohoa.vnecdn.net_8b693132ec16.jpg",
+    "status": "EXISTS",
+    "size_bytes": 252563,
+    "sha256": "eb235aebb9650986aa98b1234e0d4d70ac0000de93d6fb0263d5f7c56bfce0ad"
+  },
+  {
+    "url": "https://i1-sohoa.vnecdn.net/2020/08/03/bluezone-9090-1595922576-2921-1596466292.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=2lYHjS6dltyE9dFsjerl8w",
+    "is_internal": false,
+    "local_path": "media/external/i1-sohoa.vnecdn.net_2ac76eb3936e.jpg",
+    "status": "EXISTS",
+    "size_bytes": 247125,
+    "sha256": "343ff58ced9b1409089d8c59d0527f9c67bc1588582fd1bb0fc985c4872519a4"
+  },
+  {
+    "url": "https://i1-sohoa.vnecdn.net/2020/08/04/5g-pre-announce-1-max-1000x100-2985-1955-1596484566.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=5e4Q9ftQ98GFV9m12INpwQ",
+    "is_internal": false,
+    "local_path": "media/external/i1-sohoa.vnecdn.net_bd66a12eb60c.jpg",
+    "status": "EXISTS",
+    "size_bytes": 19861,
+    "sha256": "83a6d3e8859e5120880a62b2b53358e0e92898035bf002cba65aab3be11a75fc"
+  },
+  {
+    "url": "https://i1-sohoa.vnecdn.net/2020/08/04/Copy-of-Pixel-4a-Front-Back-2-7185-8743-1596484566.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=qrTs_6cGylYDmael4CZIyA",
+    "is_internal": false,
+    "local_path": "media/external/i1-sohoa.vnecdn.net_a9feb2ef2eae.jpg",
+    "status": "EXISTS",
+    "size_bytes": 21728,
+    "sha256": "2bb7b46e26673eda6171f65bc5ea6c9bd5888328ccce698d648f7fb42a07a770"
+  },
+  {
+    "url": "https://lh3.googleusercontent.com/76VMjNU8Ac2hNBwAo4cv9yL5_rJ3iGgAXhhdvq1h1o178Sjy0UkeRokhf2hC7LH8B0jpe8rQmRTR8eZANvM0sGDi3jKq-fWUf3oD7efdqLOWR5aK6L0w8y_SuuxsP9r1npb3YlahUvZf4Gybug",
+    "is_internal": false,
+    "local_path": "media/external/lh3.googleusercontent.com_5bfcefc07f9e.jpg",
+    "status": "EXISTS",
+    "size_bytes": 21572,
+    "sha256": "21f83c6ad90569672c11735a6378739049a9d66e9603fbb65486fb01e6a3c189"
+  },
+  {
+    "url": "https://lh3.googleusercontent.com/WzvwKwbvLX7e_83jWZZ7iM8T_YUSdNumqX5ynvKlx3R0vdY6_WQIZ7XKMkGaIN6c9rzh7n1o5yL9ngQocDsCFG0EOaWtmbYQWqKt-2nnm_3Y6IHJ5WKQYI0199vqPNEbdBKbi_Xqlwq5ml-rNg",
+    "is_internal": false,
+    "local_path": "media/external/lh3.googleusercontent.com_3d7dc153fdbb.jpg",
+    "status": "EXISTS",
+    "size_bytes": 29866,
+    "sha256": "80ffe12647b8221b0f576bcdac1cdf9a54b4c0c60e003f569ae51c8c8cf8cc57"
+  },
+  {
+    "url": "https://lh3.googleusercontent.com/sdmEcOp-wDKc4ZNav7tx55cl4awgF6KHyPYvJ1TzGYzajFLNkCynOslw7dxcxVUZwNGBUKwQLGUyzbcT_l3GPFtE8aosohotYwLKWrt2YGRzUDKQbuqXfFjgsfPEGp2iEcr4ccBPPwnDzWoThQ",
+    "is_internal": false,
+    "local_path": "media/external/lh3.googleusercontent.com_a4ce25ed34cc.jpg",
+    "status": "EXISTS",
+    "size_bytes": 31432,
+    "sha256": "3dc7c22ec445ca000acd16fc416e05e3e79e478a88d75ac0879ba7776eb1188a"
+  },
+  {
+    "url": "https://lh4.googleusercontent.com/WC4_TtLiqDt1zSz_nxcupZVEz86q-vHCtf3VumpD4o3WMzn8_DfZq21t-MplGux4uPawkjztm3aPEKbBIrqUlbOdnlBknHaBR_fATueuollbM02F1WizZ0fesvAh-2CR0yW-XFYUL6wO8Ge9eQ",
+    "is_internal": false,
+    "local_path": "media/external/lh4.googleusercontent.com_94ae45d988c3.jpg",
+    "status": "EXISTS",
+    "size_bytes": 26156,
+    "sha256": "3dfb069d5c694ff6b08c4ce1d136c8df09b7a04f2d83b8041eddfcd1ad24b90d"
+  },
+  {
+    "url": "https://lh4.googleusercontent.com/Z4VeOZsbr3GarN-PC9L6FckQARNEF7ZqI0oLpPfPQt6l55ma_K0F4VErKct5-8wkjq-RQ-D_Phyz275MwWKQUIfY2JTLPpi3tIlz4QYmikbZfyrUOzePBYeJUm703XNUJgho4GtUL4OwfY3H3A",
+    "is_internal": false,
+    "local_path": "media/external/lh4.googleusercontent.com_bdd5920a3455.jpg",
+    "status": "EXISTS",
+    "size_bytes": 12071,
+    "sha256": "3451de5adeb497dc6f2353d984321597277ee990e30e3e574ca605b5475feea9"
+  },
+  {
+    "url": "https://lh5.googleusercontent.com/0CQDiJA1_qwlL8y65ecXX0s7buBuT6id8rHc42JPMfD5a-87-jfBg5KQAhNPVrR-WUoPQf1MqoC3z3lXTpK9RnCb4Of5ZrOcMReQe_lUrhbk8ERz-nqmE75N_rsArOtdrVm26Z1MIz8R0VEKrg",
+    "is_internal": false,
+    "local_path": "media/external/lh5.googleusercontent.com_1e2c9561a3a9.jpg",
+    "status": "EXISTS",
+    "size_bytes": 10673,
+    "sha256": "0819b534807a7ec9b6c11b31e1d4236d39596b5e0ff64d444eeaf9ae9f68fee9"
+  },
+  {
+    "url": "https://lh5.googleusercontent.com/4ALyYsPc_ujq_BFXTUr_jd9vh5elcK47O_CrTmBA3TCcjt021ZvstFL2cWMgc6AxhehdWN1FAo9pnsbFHAWZxF9yPIn5mDKKFFGLt2cSJLKpd8bbnAtrsXM6OcsTK4H_Mrm3DGVA0nJ1dV2apg",
+    "is_internal": false,
+    "local_path": "media/external/lh5.googleusercontent.com_cc0176c33f98.jpg",
+    "status": "EXISTS",
+    "size_bytes": 36565,
+    "sha256": "f7ae3bbfd85d761570136d9e60ee24e285e2145727603671df166e332b7540e8"
+  },
+  {
+    "url": "https://lh5.googleusercontent.com/bhph_4rLAbne_UU2gc9kECOivPzljBSuPoR0FVWauY17YTGeQ7h3T53EEloFfQzf0k3RTX9nI-UxpU6EPppciUZeTEi_UmMpRlVgjmM3z8mYF1zoC43j_FfRhcpTDc5RkEd9nZWfJA7qSNGZ0A",
+    "is_internal": false,
+    "local_path": "media/external/lh5.googleusercontent.com_887a6f7c19c1.jpg",
+    "status": "EXISTS",
+    "size_bytes": 32130,
+    "sha256": "69e5184dbf9aca944a128a6ce3cde1cabbacef1d66a986198d817080d73f6031"
+  },
+  {
+    "url": "https://lh5.googleusercontent.com/t9-qajBjABTXcF9Aa-pRp3UVYWdUV3ffoL5LryusxeVRyISU8aZ9hTLP_mt_qeWMBjNzHENR-0UZukJDAxkmrmXZNh2adm3cbb9Ek72Vsu2lBmZ-ZDgrNcjMCLnb-VZd5COTsvejTHL2hkS5DQ",
+    "is_internal": false,
+    "local_path": "media/external/lh5.googleusercontent.com_778ba45497f7.jpg",
+    "status": "EXISTS",
+    "size_bytes": 23101,
+    "sha256": "a054a9cb330eec0374f743f2159d914dbe5c0169a0ac8ab64eef4bb453444825"
+  },
+  {
+    "url": "https://lh6.googleusercontent.com/3--GujiHq83j-IxRZWuW11zxXX76H5x8zbYxM1j9h65AOVlqzzpv2BDXPTbdigKqc0gO2RaIo1MnbmknczX3QgYMwvwKE1RL6UN-KPF-rcqmIXH-oRQ4GGJvN5dMvupYMRZZrYRZeKqNIL2X-w",
+    "is_internal": false,
+    "local_path": "media/external/lh6.googleusercontent.com_775a028499d6.jpg",
+    "status": "EXISTS",
+    "size_bytes": 3292,
+    "sha256": "d8f2deaff145a727f28952f7cd5c96737d5c83b35ecbe09ad4e3fc71244dc9c7"
+  },
+  {
+    "url": "https://lh6.googleusercontent.com/Cpxv8zqYW457zwfMILYtafcn5Cc-dR-lYApZT7ObOsJpFPb-4BIZi5zPQePE44Tb2VgF_c8QHLfdWNz_DSrwp9_SoxHE1jZ3Fc6ZIKg1H4V89iwSOz5rXaFspQyZ2jvxMgLrMOTnVmRXKpERgA",
+    "is_internal": false,
+    "local_path": "media/external/lh6.googleusercontent.com_581adaeb7f56.jpg",
+    "status": "EXISTS",
+    "size_bytes": 32100,
+    "sha256": "d72256a6e17abdce2e4869863434571d6bda8e20f5e6899ea3f52de761bdda7d"
+  },
+  {
+    "url": "https://lh6.googleusercontent.com/ZQVG2108Xv1kORG4rW03IeKUxRTuTHFJ-aRoUsgeMN9kFLtBy-PS1evfTnltICIvrGZEwlz1CLe3OrNjSwl70O06HduVMwgCdeocPGuL4djGnF_QoVaUg3pnXY0NHTm4ZAV3rpGMSwkPrDutTg",
+    "is_internal": false,
+    "local_path": "media/external/lh6.googleusercontent.com_a2a3050117da.jpg",
+    "status": "EXISTS",
+    "size_bytes": 20907,
+    "sha256": "6a99d35e6306d2b67b604767bf596cae964b5329186e045cea528cd56c3eb653"
+  },
+  {
+    "url": "https://lh6.googleusercontent.com/uv5X5oWHw47AxHyI_WoW-CaB37Ys_VUkqGl2dsyF7J8Uf9ImKZVrp9SdRUH05cJsh45t-QP3Wt6lb9JSzywHlmWfe3P1h3vTpZk3YeXTMn00BIiGN6cN--quvUEa8HZOEsFfvjgATDqGH9onOQ",
+    "is_internal": false,
+    "local_path": "media/external/lh6.googleusercontent.com_ad757498c511.jpg",
+    "status": "EXISTS",
+    "size_bytes": 29703,
+    "sha256": "cf067cf183be0c818d645747a84ed3fc680369f6b2dc6b9621f750ae83524d5d"
+  },
+  {
+    "url": "https://lh6.googleusercontent.com/x68wa9143FZgb0nq-SswAGVRt7PaAo4lUW9B2Uik-UUZU2_f3DK2myKLyZiau7CLNfWnFP4pkuRAcfE6whHBoTu9qn54mIJp9oGjnk3ZwMcPpL4vxdO5U-HV6iKu8SlCKloEqntJRj0YVJRA_Q",
+    "is_internal": false,
+    "local_path": "media/external/lh6.googleusercontent.com_132d9dc2c998.jpg",
+    "status": "EXISTS",
+    "size_bytes": 37643,
+    "sha256": "b09dd75e31af5e2064141c6079f77348bbc41e123ca0dbb262d051cb42f55d38"
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/about/media/product/retail/ssd/ultra_3d_ssd/ultra-3d-ssd-sandisk-1000x1000.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ExtremePRO_SDHC_U3_Front_32GB-retina.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ExtremePRO_SDXC_U3_Front_128GB-retina.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ExtremePRO_SDXC_U3_Front_256GB-retina.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ExtremePRO_SDXC_U3_Front_512GB-retina.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ExtremePRO_SDXC_U3_Front_64GB-retina.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-400gb-micro-sdxc-a1-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-microsd-128gb-sandisk-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-microsd-16gb-sandisk-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-microsd-256gb-sandisk-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-microsd-32gb-sandisk-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-microsd-64gb-sandisk-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/assets/product/retail/ultra-microsd-a1-200gb-sandisk-700x700.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  {
+    "url": "https://www.sandisk.com/content/dam/sandisk-main/en_us/portal-assets/product-images/retail-products/Standard_SSDPLUS_Front-retina.png",
+    "is_internal": false,
+    "local_path": "",
+    "status": "PENDING_DOWNLOAD",
+    "size_bytes": 0,
+    "sha256": ""
+  }
+]

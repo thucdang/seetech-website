@@ -1,0 +1,93 @@
+services:
+  db:
+    image: mysql:8.4
+    container_name: seetech_dev_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${WORDPRESS_DB_NAME:-wordpress}
+      MYSQL_USER: ${WORDPRESS_DB_USER:-wordpress}
+      MYSQL_PASSWORD: ${WORDPRESS_DB_PASSWORD:-wordpress_dev_password}
+      MYSQL_ROOT_PASSWORD: ${WORDPRESS_DB_ROOT_PASSWORD:-wordpress_dev_root_password}
+    ports:
+      - "${MYSQL_HOST_PORT:-3306}:3306"
+    volumes:
+      - mysql_dev_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u root -p$${MYSQL_ROOT_PASSWORD} --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      - seetech_dev_network
+
+  wordpress:
+    image: wordpress:6.8-php8.3-apache
+    container_name: seetech_dev_wordpress
+    restart: unless-stopped
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: ${WORDPRESS_DB_NAME:-wordpress}
+      WORDPRESS_DB_USER: ${WORDPRESS_DB_USER:-wordpress}
+      WORDPRESS_DB_PASSWORD: ${WORDPRESS_DB_PASSWORD:-wordpress_dev_password}
+      WORDPRESS_TABLE_PREFIX: wp_
+      WORDPRESS_DEBUG: "1"
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_DEBUG_LOG', true);
+        define('WP_DEBUG_DISPLAY', false);
+    volumes:
+      - wordpress_dev_data:/var/www/html
+      - ./wordpress/wp-content/themes/seetech:/var/www/html/wp-content/themes/seetech
+      - ./wordpress/wp-content/plugins/seetech-core:/var/www/html/wp-content/plugins/seetech-core
+      - ./legacy_backup:/legacy_backup:ro
+    ports:
+      - "${WORDPRESS_HOST_PORT:-8080}:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - seetech_dev_network
+
+  wpcli:
+    image: wordpress:cli-2.12
+    container_name: seetech_dev_wpcli
+    environment:
+      WP_CLI_ALLOW_ROOT: "1"
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: ${WORDPRESS_DB_NAME:-wordpress}
+      WORDPRESS_DB_USER: ${WORDPRESS_DB_USER:-wordpress}
+      WORDPRESS_DB_PASSWORD: ${WORDPRESS_DB_PASSWORD:-wordpress_dev_password}
+      WORDPRESS_SITE_URL: http://localhost:${WORDPRESS_HOST_PORT:-8080}
+      WORDPRESS_TITLE: SEETECH
+      WORDPRESS_ADMIN_USER: ${WORDPRESS_ADMIN_USER:-seetech_admin}
+      WORDPRESS_ADMIN_PASSWORD: ${WORDPRESS_ADMIN_PASSWORD:-seetech_dev_admin_password}
+      WORDPRESS_ADMIN_EMAIL: ${WORDPRESS_ADMIN_EMAIL:-admin@seetech.com.vn}
+    volumes:
+      - wordpress_dev_data:/var/www/html
+      - ./wordpress/wp-content/themes/seetech:/var/www/html/wp-content/themes/seetech
+      - ./wordpress/wp-content/plugins/seetech-core:/var/www/html/wp-content/plugins/seetech-core
+      - ./legacy_backup:/legacy_backup:ro
+    depends_on:
+      - wordpress
+    command:
+      - /bin/sh
+      - -c
+      - |
+        until wp core is-installed --allow-root 2>/dev/null; do
+          wp core install --url="$${WORDPRESS_SITE_URL}" --title="$${WORDPRESS_TITLE}" --admin_user="$${WORDPRESS_ADMIN_USER}" --admin_password="$${WORDPRESS_ADMIN_PASSWORD}" --admin_email="$${WORDPRESS_ADMIN_EMAIL}" --skip-email --allow-root >/dev/null 2>&1 || true
+          sleep 3
+        done
+        wp theme activate seetech --allow-root
+        wp plugin activate seetech-core --allow-root
+        wp seetech import --allow-root
+        wp rewrite structure '/%postname%/' --allow-root
+        wp rewrite flush --allow-root
+    networks:
+      - seetech_dev_network
+
+volumes:
+  mysql_dev_data:
+  wordpress_dev_data:
+
+networks:
+  seetech_dev_network:
+    driver: bridge

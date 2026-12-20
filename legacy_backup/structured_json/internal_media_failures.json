@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/files/KJ17ex7_7B_Series-p8679-c3994-en_EU-1348737753.pdf",
+    "status": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/02.bmp",
+    "status": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.seetech.com.vn/datafiles/9038/upload/images/01.bmp",
+    "status": "HTTPError: HTTP Error 404: Not Found"
+  }
+]
