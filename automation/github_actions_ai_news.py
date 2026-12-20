@@ -4,6 +4,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
+import urllib.error
 
 
 def required_env(name):
@@ -33,13 +34,17 @@ def request_json(url, payload=None, headers=None, method=None):
         headers=headers or {},
         method=method or ("POST" if data is not None else "GET"),
     )
-    with urllib.request.urlopen(req, timeout=90) as response:
-        return json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=90) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as error:
+        body = error.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"HTTP {error.code} from {urllib.parse.urlsplit(url).netloc}: {body[:1000]}") from error
 
 
 def resolve_gemini_model():
     if GEMINI_MODEL:
-        return GEMINI_MODEL
+        return GEMINI_MODEL.lower().removeprefix("models/")
 
     models_url = (
         "https://generativelanguage.googleapis.com/v1beta/models"
@@ -49,7 +54,7 @@ def resolve_gemini_model():
     compatible = []
     for model in models.get("models", []):
         methods = model.get("supportedGenerationMethods", [])
-        name = str(model.get("name", "")).removeprefix("models/")
+        name = str(model.get("name", "")).removeprefix("models/").lower()
         if "generateContent" in methods and name:
             compatible.append(name)
 
