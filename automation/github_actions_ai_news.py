@@ -2,6 +2,7 @@ import base64
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 import urllib.error
@@ -28,18 +29,26 @@ COUNT = max(1, min(10, int(os.environ.get("AI_ARTICLE_COUNT", "6"))))
 
 def request_json(url, payload=None, headers=None, method=None):
     data = None if payload is None else json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=data,
-        headers=headers or {},
-        method=method or ("POST" if data is not None else "GET"),
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=90) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as error:
-        body = error.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"HTTP {error.code} from {urllib.parse.urlsplit(url).netloc}: {body[:1000]}") from error
+    for attempt in range(3):
+        req = urllib.request.Request(
+            url,
+            data=data,
+            headers=headers or {},
+            method=method or ("POST" if data is not None else "GET"),
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            body = error.read().decode("utf-8", errors="replace")
+            raise RuntimeError(f"HTTP {error.code} from {urllib.parse.urlsplit(url).netloc}: {body[:1000]}") from error
+        except (TimeoutError, urllib.error.URLError, ConnectionError) as error:
+            if attempt == 2:
+                raise RuntimeError(
+                    f"Network timeout/connection error from {urllib.parse.urlsplit(url).netloc} "
+                    f"after 3 attempts: {error}"
+                ) from error
+            time.sleep(5 * (attempt + 1))
 
 
 def resolve_gemini_model():
